@@ -1,0 +1,20 @@
+{
+  "title": "Decision-Model Surgeon: Can a Small Decision Model Guide Neural Network Repair? Better Than Random, Not Than a Simple Rule",
+  "description": "Research repository for Decision-Model Surgeon: tests whether a small typed decision model can choose which weights to edit to repair failing neural networks. Current results (Tests 1 and 2): the decision model beats random search and its shuffled-evidence control, but does not beat simple decision-tree/greedy baselines. Includes notebooks, 18 CSV datasets, and figures. The 17 Dec 2026 draft report is withheld because its conclusions predate Tests 1 and 2.",
+  "creators": [
+    {
+      "name": "Muhammad Ibrahim Zia",
+      "orcid": "0009-0009-1445-0401"
+    }
+  ],
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "keywords": [
+    "neural network repair",
+    "decision models",
+    "quantization",
+    "model surgery",
+    "reproducibility"
+  ]
+}

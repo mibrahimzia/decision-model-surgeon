@@ -127,7 +127,7 @@ All files in `figures/` are PNGs. The superseded early PTQ render `step11_b.png`
 7. **`notebooks/final.ipynb` cell 2 duplicates cell 1's source with no outputs.** Harmless, but confusing for a reader; left untouched.
 8. **`step14c_gemini_dec2_n30.csv` must not be cited as Gemini results.** No separate Gemini run data was found in the folder.
 9. **Citations from the old draft are unverified.** Open each source and confirm links/claims before formal publication.
-10. **Dataset DOI not minted.** Upload `data/` (at least `failures_v1.csv` and the run CSVs) to Zenodo or OSF; put the author's ORCID in the Zenodo author field and add the DOI here.
+10. **Dataset DOI not minted.** `data/` (at least `failures_v1.csv` and the run CSVs) still needs to be uploaded to Zenodo or OSF. `.zenodo.json` now records the author ORCID (`0009-0009-1445-0401`) for the Zenodo deposit, but no DOI exists yet; add the DOI here once minted.
 
 **Open items for the author:**
 
@@ -145,3 +145,4 @@ All files in `figures/` are PNGs. The superseded early PTQ render `step11_b.png`
 - Moved figure documentation into this top-level README and removed `figures/README.md`.
 - Fixed the notebook cell-index note: the Gemini relabel is in `final.ipynb` cell 0, not cell 1.
 - Redacted a harmless key-format placeholder inside one `getpass` prompt in `exploration.ipynb`; re-ran the secret scan on the cleaned repo: no matches.
+- Added `.zenodo.json` with author ORCID `0009-0009-1445-0401` and the Apache-2.0 license; no Zenodo deposit or DOI has been created yet.
