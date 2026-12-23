@@ -2,11 +2,15 @@
 
 **Status:** working research repository, updated 24 Dec 2026. The earlier 17 Dec 2026 write-up predates Tests 1 and 2 and has been withdrawn; the current results are below. Sample sizes are small; read [Limitations, gaps and open questions](#limitations-gaps-and-open-questions) before citing anything here.
 
+**DOI:** [10.5281/zenodo.25583767](https://doi.org/10.5281/zenodo.25583767)
+
+**AI assistance:** The code and write-up were AI-assisted.
+
 | | |
 |---|---|
 | **Question** | Can a small "typed" decision model (it answers only from a fixed menu, no free text) choose which weights to edit to repair a failing neural network - better than random search, cheap heuristics, or a simple decision tree - without breaking what already works? |
-| **Short answer** | **Better than random, not better than a simple rule.** The decision model (Nemotron) beat random search and its shuffled-evidence control in paired runs on held-out 4-bit policy variants. It did **not** beat a plain decision tree or greedy baseline: in Test 1 the full-menu decision tree beat it on both held-out score (60.5 vs 55.5) and runs to 80% of oracle gain (5.70 vs 7.13); in Test 2 the same-pool tree was faster (4.76 vs 5.56 runs; scores 54.5 vs 54.8). Where the model looked strong earlier, the prompt supplied threshold rules and the model was following rules; a validation gate, not the model, prevented damage to healthy nets. |
-| **Main result** | Test 2, 34 held-out policy variants: [figure and table below](#test-2---main-result-34-new-held-out-variants). |
+| **Short answer** | **Better than random, not better than a simple rule.** In the held-out Test 2 (34 new policy variants across quantization, output-layer and hidden-layer faults), the decision model (Nemotron) beat random search and its shuffled-evidence control, but did **not** beat greedy or a simple decision tree; neither pre-set bar passed (Bar 1: beat random and greedy; Bar 2: also beat the same-pool tree). Test 1 (n=30) was the development set, not held-out: the full-menu tree beat it on score (60.5 vs 55.5) and RunsTo80 (5.70 vs 7.13), and Nemotron's +1.23-run edge over greedy did not replicate in Test 2 (+0.21, 95% CI includes zero). Where the model looked strong earlier, the prompt supplied threshold rules and the model was following rules; a validation gate, not the model, prevented damage to healthy nets. |
+| **Main result** | Test 2, 34 new held-out policy variants (quantization, output-layer and hidden-layer faults): [figure and table below](#test-2---main-result-34-new-held-out-variants). |
 | **Latest runs** | `notebooks/final.ipynb` - Test 1 (step14c, 30 variants) and Test 2 (34 new variants) |
 | **Raw data** | [data/](data/) - 18 CSVs, described in [data/README.md](data/README.md) |
 | **History notebook** | `notebooks/exploration.ipynb` - 49-cell lab notebook (Steps 7-14), kept as history and intentionally not cleaned |
@@ -23,11 +27,11 @@ decision-model-surgeon/
   figures/                       9 PNGs (status and provenance below)
 ```
 
-The 17 Dec 2026 draft report and the proposal PDF are deliberately **not** in this repository. The draft's conclusions were superseded by Tests 1 and 2; the proposal describes plans rather than completed work. Original files in the author's working folder were left untouched.
+The 17 Dec 2026 draft report and the proposal PDF are deliberately **not** in this repository. The draft's conclusions were superseded by Tests 1 and 2; the proposal describes plans rather than completed work.
 
 ## Test 2 - main result (34 new held-out variants)
 
-`data/test2_results.csv` (238 rows = 34 variants x 7 methods). Environments: MountainCar 12, CartPole 11, Acrobot 11. Tracks: `TrackA_Quant` 11, `T2_Output` 12, `T2_Hidden` 11.
+`data/test2_results.csv` (238 rows = 34 variants x 7 methods). Environments: MountainCar 12, CartPole 11, Acrobot 11. Tracks: `TrackA_Quant` 11 (quantization faults), `T2_Output` 12 (output-layer faults), `T2_Hidden` 11 (hidden-layer faults).
 
 ![Test 2 results](figures/test2_results.png)
 
@@ -47,12 +51,18 @@ The 17 Dec 2026 draft report and the proposal PDF are deliberately **not** in th
 - There is **no Oracle row** in `test2_results.csv`. Oracle and baseline values are columns in `data/test2_cache_variants.csv`: mean `oracle_test` 63.63, `base_test` 20.49, `headroom` 45.03. Oracle by environment: MountainCar 52.05, CartPole 79.11, Acrobot 60.77. `RecFrac` is computed against each variant's oracle.
 - Gate pass rate: 25/34 variants (`TrackA_Quant` 9/11, `T2_Output` 8/12, `T2_Hidden` 8/11).
 - Paired bootstrap on `RunsTo80` (baseline minus Nemotron; positive = Nemotron faster): Random (same pool) **+1.94 [+1.07, +2.82]**; Greedy +0.21 [-0.82, +1.15]; Tree (same pool) **-0.79 [-1.79, +0.06]**; Tree (full menu) -0.44 [-2.09, +1.21]; Nemotron (shuffled evidence) **+1.62 [+0.38, +2.91]**.
+- **Pre-set bars (defined in `final.ipynb` cell 1).** Both use the lower bound of the 95% paired-bootstrap CI on `RunsTo80`:
+  - **Bar 1 - beat random and greedy.** Requires the lower CI bound to be > 0 versus both `Random (same pool)` and `Greedy`. **Not passed:** Random (same pool) +1.94 [+1.07, +2.82], Greedy +0.21 [-0.82, +1.15].
+  - **Bar 2 - also beat the same-pool tree.** Requires Bar 1 plus the lower CI bound > 0 versus `Tree (same pool)`. **Not passed:** Tree (same pool) -0.79 [-1.79, +0.06].
+  - **Outcome: neither bar passed in Test 2.** The pre-set criteria for a positive result were not met; the +0.21-run edge over greedy is not a replication of the Test 1 +1.23-run edge.
 - On the 25 gate-pass variants only: Nemotron 3.60 runs to 80 (Hit80 0.96, Test 66.8), Greedy 3.88 (0.92, 64.0), Tree (same pool) 2.52 (1.00, 66.9), shuffled evidence 5.80.
 - Cell 1's printed progress stops at "33/34 done"; the checkpoint/CSV nevertheless contains all 34 variants.
 
-## Test 1 - step14c (30 cached variants)
+## Test 1 - development set (step14c, 30 cached variants)
 
-`data/step14c_nemotron_n30.csv` (30 variants x 9 methods). `final.ipynb` cell 0 relabels the duplicate Gemini file in place and reruns Nemotron on the cached variants; cell 1 is Test 2; cell 2 repeats cell 1's source with no outputs. Cell 0 reports the model as `nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16`, VRAM 5.98 GB. Cell 1 records `transformers 5.27.1`, `torch 2.14.1+cu130`.
+Test 1 was the development set, not held-out: the ranking and shortlist were changed after seeing results on these 30 variants. Nemotron's +1.23-run advantage over greedy (95% CI [+0.27, +2.13]) did not replicate in Test 2 (+0.21 [-0.82, +1.15]).
+
+`data/step14c_nemotron_n30.csv` holds the separate Nemotron rerun (30 variants x 9 methods) used in the table below. `data/step14c_results_n30.csv` is the mislabelled file whose three `Nemotron (...)` arms are actually the Gemini-Dec2 run (`RunsTo80` = 7.40 for the real-evidence arm); `data/step14c_gemini_dec2_n30.csv` is the corrected Gemini-Dec2 file (same results apart from a 4e-16 float difference in one `Test` entry, with labels fixed). `final.ipynb` cell 0 checks the Gemini-Dec2 CSV for leftover `Nemotron` labels (rewriting them to `Gemini-Dec2` if found) and reruns Nemotron on the cached variants; cell 1 is Test 2; cell 2 repeats cell 1's source with no outputs. Cell 0 reports the model as `nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16`, VRAM 5.98 GB. Cell 1 records `transformers 5.27.1`, `torch 2.14.1+cu130`.
 
 | Method | Test | RecFrac | RunsTo80 | Hit80 | Model secs / variant |
 |---|---|---|---|---|---|
@@ -72,11 +82,11 @@ The 17 Dec 2026 draft report and the proposal PDF are deliberately **not** in th
 
 ## What the latest runs actually show
 
-- **Nemotron beats random search in both tests** (Test 1: +1.70 runs, Test 2: +1.94 runs over same-pool random; 95% CIs above 0), and beats its shuffled-evidence control in both (Test 1 borderline at +1.33 [+0.00, +2.67]; Test 2 +1.62 [+0.38, +2.91]).
-- **It does not beat the simple baselines.** In Test 1 Nemotron beats telemetry-greedy (+1.23 runs), but a plain decision tree on the same top-24 ties it (+0.03 [-0.90, +1.03]), and the full-menu decision tree is clearly ahead on both metrics (Test 60.46 vs 55.54; RunsTo80 5.70 vs 7.13). In Test 2 Nemotron vs greedy is a tie (+0.21 [-0.82, +1.15]) and the same-pool tree is at least as fast (-0.79 [-1.79, +0.06]), with Test 54.84 vs 54.51.
-- **The neutral-label arm does not separate** from the real-evidence arm in Test 1 (+0.30 [-0.53, +1.23]). This is a different run from the "neutral prompt" leak test still listed as future work.
-- **The gap to oracle remains large** in both tests (RunsTo80 ~5-7 vs 1; Test ~55 vs 78 in Test 1, oracle 63.6 in Test 2) and the gate passes only 60-74% of variants.
-- **Conclusion:** with a generic menu the decision model is not better than cheap baselines; it only pays off when the task or evidence is constrained in its favour. This holds across both newer tests.
+- **Nemotron beats random search in both tests** (Test 1: +1.70 runs over same-pool random, 95% CI [+0.73, +2.78]; Test 2: +1.94 [+1.07, +2.82]), and is ahead of its shuffled-evidence control in both (Test 1 borderline: +1.33 [+0.00, +2.67]; Test 2: +1.62 [+0.38, +2.91]).
+- **It does not beat the simple baselines.** In held-out Test 2 it ties greedy (+0.21 [-0.82, +1.15]) and does not beat the same-pool tree (-0.79 [-1.79, +0.06]); Test is 54.84 vs 54.51. In the Test 1 development set it beat Telemetry-Greedy (+1.23 [+0.27, +2.13]) but that edge did not replicate in Test 2; a plain decision tree on the same top-24 tied it (+0.03 [-0.90, +1.03]), and the full-menu tree was clearly ahead on both metrics (Test 60.46 vs 55.54; RunsTo80 5.70 vs 7.13).
+- **The neutral-label arm does not separate** from the real-evidence arm in the Test 1 development set (+0.30 [-0.53, +1.23]). This is a different run from the "neutral prompt" leak test still listed as future work.
+- **The gap to oracle remains large** in both tests (RunsTo80 ~5-7 vs 1; Test ~55 vs oracle 78.3 in Test 1 and 63.6 in Test 2) and the gate passes only 60-74% of variants.
+- **Conclusion:** with a generic menu, the decision model beats random search but does not beat cheap baselines; neither pre-set bar passed in Test 2.
 
 ## Earlier experiments (17 Dec 2026 draft - superseded, kept as background)
 
@@ -135,31 +145,25 @@ All files in `figures/` are PNGs. The superseded early PTQ render `step11_b.png`
 
 ## Data and security notes
 
-- **No pickles are shipped.** The three `.pkl` caches from `drive-download-20261223T211957Z-1-001/` (`step14_cache`, `test2_cache`, `test2_ckpt`) were inspected and converted to CSV (`step14_cache_variants.csv`, `step14_cache_candidates.csv`, `test2_cache_variants.csv`, `test2_cache_candidates.csv`, `test2_cache_tried.csv`).
+- **No pickles are shipped.** The three Colab Drive `.pkl` caches (`step14_cache`, `test2_cache`, `test2_ckpt`) were inspected and converted to CSV (`step14_cache_variants.csv`, `step14_cache_candidates.csv`, `test2_cache_variants.csv`, `test2_cache_candidates.csv`, `test2_cache_tried.csv`).
 - `test2_ckpt.pkl` was the resume checkpoint for Test 2; its 238 records were verified identical to `test2_results.csv` on every column (zero difference), so no separate `test2_ckpt_records.csv` is kept.
-- `step14c_gemini_dec2_n30.csv` is **not independent Gemini evidence**: it is numerically identical to `step14c_results_n30.csv` (max float difference 4e-16) with only the three Nemotron method labels rewritten as `Gemini-Dec2 (...)`; `final.ipynb` cell 0 does that relabel in place. `step14c_nemotron_n30.csv` is the distinct real Nemotron rerun.
+- **Gemini-Dec2 was first mislabelled as Nemotron.** `step14c_results_n30.csv` is the mislabelled file: its three `Nemotron (...)` arms are actually the 30-variant Gemini-Dec2 run, with `RunsTo80` = 7.40 for the real-evidence arm. `step14c_gemini_dec2_n30.csv` is the corrected file (same results apart from a 4e-16 float difference in one `Test` entry, with `Gemini-Dec2` labels); `final.ipynb` cell 0 checks that file and rewrites any leftover `Nemotron` labels. `step14c_nemotron_n30.csv` is the separate Nemotron rerun (`RunsTo80` = 7.13 for the real-evidence arm).
 - `failures_v1.csv` (90 x 32: starved-digit MNIST nets, baseline recall, best grid bias/gradient repair, per-class recall/confidence) was generated by `exploration.ipynb` cell 8 and included in `data/`.
-- Raw CSVs that notebook code saves but that are **not** in the folder: `step11_run1.csv`, `step11b_run1.csv`, `step12b_ptq_surgery.csv`, `step13_race.csv`, `jevlike_run1.csv`, and `paper_hf_heldout_benchmark.csv` (the draft's `paper_hf_benchmark.csv`). Their outputs survive only as notebook cell text/figures where present.
-- **Secret check:** the requested `findstr` scan for the Google/OpenRouter key prefixes and the school-name substring returned no matches after redacting a harmless key-format placeholder from one OpenRouter `getpass` prompt in `exploration.ipynb`. A broader Python scan of every file, notebook cell source/output, and zip member for email addresses and common API-key patterns also found nothing. API keys are read at runtime from `getpass`, Colab `userdata`, or environment variables; no key is embedded. A clean scan is a good sign, not proof.
+- Raw CSVs that notebook code saves but that are **not** in this repository: `step11_run1.csv`, `step11b_run1.csv`, `step12b_ptq_surgery.csv`, `step13_race.csv`, `jevlike_run1.csv`, and `paper_hf_heldout_benchmark.csv` (the draft's `paper_hf_benchmark.csv`). Their outputs survive only as notebook cell text/figures where present.
+- **No embedded API keys.** API keys are read at runtime from `getpass`, Colab `userdata`, or environment variables. After redacting a harmless key-format placeholder from one `getpass` prompt in `exploration.ipynb`, a scan of every repository file and notebook output for Google/OpenRouter key prefixes, the school-name substring, email addresses, and common API-key patterns found no matches. A clean scan is a good sign, not proof.
 - Notebook outputs include provider host names and Hugging Face download warnings; these are harmless but noisy.
-- `notebooks/exploration.ipynb` is the messy 49-cell history notebook and is intentionally not cleaned. Original working files were not modified.
+- `notebooks/exploration.ipynb` is the 49-cell history notebook and is intentionally left uncleaned.
 
 ## Limitations, gaps and open questions
 
 1. **Full up-to-date report not yet written.** This README is the current summary; the earlier 17 Dec draft is withheld because its conclusions predate Tests 1 and 2.
-2. **Small n and limited CIs.** Test 1 has n=30 variants, Test 2 has n=34. Paired bootstrap CIs are only for `RunsTo80`; the figure's error bars are unpaired 95% CIs of the mean. Earlier experiments were one run per environment, 20 episodes, 10 nets per regime, with no confidence intervals.
+2. **Small n and limited CIs.** Test 1 (development set) has n=30 variants, Test 2 (held-out) has n=34. Paired bootstrap CIs are only for `RunsTo80`; the figure's error bars are unpaired 95% CIs of the mean. Earlier experiments were one run per environment, 20 episodes, 10 nets per regime, with no confidence intervals.
 3. **Old 3.4 table unreproducible.** Its CSV and figure are missing and the oracle's winning edit was not logged. Do not cite it; use Tests 1 and 2 instead.
 4. **Missing raw run tables** for several earlier steps (listed above); only summaries/figures in notebook output exist for 3.2, 3.3, Step 13 and the Jev-like arm.
 5. **Prompt leakage in old 3.2 and 3.3.** A neutral-prompt rerun is still future work; the Test 1 neutral-label arm is not the same test.
 6. **Hardware/version record incomplete.** Cell 0 reports 5.98 GB VRAM but no GPU name; cell 1 records `transformers 5.27.1`, `torch 2.14.1+cu130`. The old "about 1 s/call" self-hosted figure has unconfirmed hardware; keep hosted API (0.17-0.56 s/call, ~$0) and self-hosted (8-11 s/call on Colab T4, 9.8 GB VRAM) separate.
 7. **`notebooks/final.ipynb` cell 2 duplicates cell 1's source with no outputs.** Harmless, but confusing for a reader; left untouched.
-8. **`step14c_gemini_dec2_n30.csv` must not be cited as Gemini results.** No separate Gemini run data was found in the folder.
+8. **Gemini-Dec2 and Nemotron labels in the 30-variant files.** `step14c_results_n30.csv` is mislabelled: its three `Nemotron (...)` arms are actually the Gemini-Dec2 run (`RunsTo80` = 7.40 for real evidence). Use `step14c_gemini_dec2_n30.csv` for corrected Gemini-Dec2 labels and `step14c_nemotron_n30.csv` for the separate Nemotron rerun (`RunsTo80` = 7.13).
 9. **Citations from the old draft are unverified.** Open each source and confirm links/claims before formal publication.
-10. **Dataset DOI not minted.** `data/` (at least `failures_v1.csv` and the run CSVs) still needs to be uploaded to Zenodo or OSF. `.zenodo.json` now records the author ORCID (`0009-0009-1445-0401`) for the Zenodo deposit, but no DOI exists yet; add the DOI here once minted.
-
-**Open items for the author:**
-
-- Do the raw CSVs above still exist on Drive (`step11_run1.csv`, `step11b_run1.csv`, `step12b_ptq_surgery.csv`, `step13_race.csv`, `jevlike_run1.csv`, `paper_hf_heldout_benchmark.csv`)?
-- Was a real Gemini-Dec2 run done anywhere? If not, should the relabelled CSV stay labelled as a relabel or be removed from `data/`?
-- Should `prompts.md` / `first_prompt.md` (in the original working folder, not copied here) be included as documentation of the rulebook prompts?
+10. **Zenodo DOI.** The repository is archived at [10.5281/zenodo.25583767](https://doi.org/10.5281/zenodo.25583767); `.zenodo.json` records the author ORCID `0009-0009-1445-0401`.
 

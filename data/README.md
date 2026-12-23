@@ -1,6 +1,6 @@
 # Data files
 
-All CSVs here were produced by `notebooks/final.ipynb` (Tests 1 and 2) or `notebooks/exploration.ipynb` (Steps 7-13). The three `.pkl` caches from the Colab Drive folder were converted to CSV so that no pickles ship in this repo; the original pickles were not modified.
+All CSVs here were produced by `notebooks/final.ipynb` (Tests 1 and 2) or `notebooks/exploration.ipynb` (Steps 7-13). The three `.pkl` caches from the Colab Drive folder were converted to CSV so that no pickles ship in this repo.
 
 ## Result tables
 
@@ -15,15 +15,15 @@ All CSVs here were produced by `notebooks/final.ipynb` (Tests 1 and 2) or `noteb
 | `step13_candidates_cp.csv` | 48 | Same for CartPole-v1. |
 | `step14_results.csv` | 42 | Step 14 pilot: 6 variants (MountainCar/CartPole x TrackA_Quant + TrackB_Known_Bias/Scale) x 7 methods. |
 | `step14_results_n26.csv` | 210 | Step 14 on 30 variants x 7 methods (`Random`, `Telemetry-Greedy`, `Decision-Tree (LOO)`, `Nemotron` x 3 prompt modes, `Oracle`). Earlier protocol than 14c (no `Hit80`). |
-| `step14c_results_n30.csv` | 270 | Step 14c on 30 variants x 9 methods (10-step budget, `Hit80`). |
-| `step14c_gemini_dec2_n30.csv` | 270 | **Numerically identical** to `step14c_results_n30.csv` (max float difference 4e-16) except the three model arms are labelled `Gemini-Dec2 (...)` instead of `Nemotron (...)`. `final.ipynb` cell 0 explicitly rewrites `Nemotron` -> `Gemini-Dec2` in this file. Treat as the same run relabelled, not as independent Gemini evidence. |
-| `step14c_nemotron_n30.csv` | 270 | Step 14c rerun with Nemotron on the same 30 variants (the run that `final.ipynb` cell 0 prints and that differs from the file above; adds `Bad` = invalid picks, all 0). Backs the Test 1 table in the README. |
+| `step14c_results_n30.csv` | 270 | **Mislabelled 30-variant file:** its three `Nemotron (...)` arms are actually the Gemini-Dec2 run (`RunsTo80` = 7.40 for real evidence). Kept for provenance; use `step14c_gemini_dec2_n30.csv` for corrected Gemini-Dec2 labels. |
+| `step14c_gemini_dec2_n30.csv` | 270 | **Corrected Gemini-Dec2 30-variant file:** same results as `step14c_results_n30.csv` apart from a 4e-16 float difference in one `Test` entry, with the three model arms labelled `Gemini-Dec2 (...)` instead of `Nemotron (...)`. `Gemini-Dec2 (real, shuffled)` mean `RunsTo80` = 7.40. `final.ipynb` cell 0 rewrites any leftover `Nemotron` labels in this file to `Gemini-Dec2`. |
+| `step14c_nemotron_n30.csv` | 270 | Separate rerun with Nemotron on the same 30 variants (the run `final.ipynb` cell 0 prints and that backs the Test 1 table; adds `Bad` = invalid picks, all 0). Real-evidence mean `RunsTo80` = 7.13. |
 | `test2_results.csv` | 238 | Test 2 "final exam": 34 new variants (MountainCar 12, CartPole 11, Acrobot 11; tracks `TrackA_Quant` 11, `T2_Output` 12, `T2_Hidden` 11) x 7 methods (`Random (full menu)`, `Random (same pool)`, `Greedy`, `Tree (same pool)`, `Tree (full menu)`, `Nemotron`, `Nemotron (shuffled evidence)`). Columns: `VarIdx, Env, Track, Fault, Gate, Method, ModelSecs, Bad, Val, Test, RecFrac, RunsTo80, Hit80`. Complete (all 34 variants). Backs the Test 2 table and the figure below. |
 
 ### Columns common to the step14/test2 result tables
 
 - `VarIdx/Env/Track/Fault`: variant id, environment, fault track, fault id.
-- `Val`, `Test`: best validation and held-out test score reached by that method (or its trajectory).
+- `Val`, `Test`: best validation and test score reached by that method (or its trajectory).
 - `RecFrac`: fraction of the oracle's gain recovered (clipped -0.5..1.5).
 - `RunsTo80`: number of menu edits tried before reaching 80% of the oracle gain (capped at budget 10; 11 = missed).
 - `Hit80`: 1 if `RunsTo80 <= 10` (present in 14c and test2).
