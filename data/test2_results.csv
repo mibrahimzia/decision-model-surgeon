@@ -1,0 +1,239 @@
+VarIdx,Env,Track,Fault,Gate,Method,ModelSecs,Bad,Val,Test,RecFrac,RunsTo80,Hit80
+0,MountainCar-v0 (HF),TrackA_Quant,global_int5,1,Random (full menu),0.0,0,75.38899999999998,70.426,0.6816140350877194,7.67,0.59
+0,MountainCar-v0 (HF),TrackA_Quant,global_int5,1,Random (same pool),0.0,0,87.29999999999994,81.44399999999997,1.0682105263157897,3.05,1.0
+0,MountainCar-v0 (HF),TrackA_Quant,global_int5,1,Greedy,0.0,0,87.3,81.9,1.0842105263157897,2.0,1.0
+0,MountainCar-v0 (HF),TrackA_Quant,global_int5,1,Tree (same pool),0.0,0,84.4,76.2,0.8842105263157896,2.0,1.0
+0,MountainCar-v0 (HF),TrackA_Quant,global_int5,1,Tree (full menu),0.0,0,76.4,52.6,0.05614035087719303,11.0,0.0
+0,MountainCar-v0 (HF),TrackA_Quant,global_int5,1,Nemotron,27.4,0,87.3,81.9,1.0842105263157897,2.0,1.0
+0,MountainCar-v0 (HF),TrackA_Quant,global_int5,1,Nemotron (shuffled evidence),26.4,0,59.6,55.6,0.16140350877192988,11.0,0.0
+1,MountainCar-v0 (HF),TrackA_Quant,layer_0_int4,0,Random (full menu),0.0,0,10.914000000000001,10.556,0.6324528301886795,9.85,0.2
+1,MountainCar-v0 (HF),TrackA_Quant,layer_0_int4,0,Random (same pool),0.0,0,9.307,9.751000000000003,0.5818238993710692,11.0,0.0
+1,MountainCar-v0 (HF),TrackA_Quant,layer_0_int4,0,Greedy,0.0,0,10.5,11.2,0.6729559748427673,11.0,0.0
+1,MountainCar-v0 (HF),TrackA_Quant,layer_0_int4,0,Tree (same pool),0.0,0,1.9,1.1,0.03773584905660378,11.0,0.0
+1,MountainCar-v0 (HF),TrackA_Quant,layer_0_int4,0,Tree (full menu),0.0,0,8.4,7.5,0.44025157232704404,11.0,0.0
+1,MountainCar-v0 (HF),TrackA_Quant,layer_0_int4,0,Nemotron,24.6,0,10.5,11.2,0.6729559748427673,11.0,0.0
+1,MountainCar-v0 (HF),TrackA_Quant,layer_0_int4,0,Nemotron (shuffled evidence),25.4,0,10.5,11.2,0.6729559748427673,11.0,0.0
+2,MountainCar-v0 (HF),TrackA_Quant,layer_2_int4,1,Random (full menu),0.0,0,89.442,88.024,0.7308764044943821,7.32,0.6
+2,MountainCar-v0 (HF),TrackA_Quant,layer_2_int4,1,Random (same pool),0.0,0,96.085,97.73499999999999,0.9491011235955057,6.58,0.75
+2,MountainCar-v0 (HF),TrackA_Quant,layer_2_int4,1,Greedy,0.0,0,100.0,100.0,1.0,1.0,1.0
+2,MountainCar-v0 (HF),TrackA_Quant,layer_2_int4,1,Tree (same pool),0.0,0,100.0,100.0,1.0,2.0,1.0
+2,MountainCar-v0 (HF),TrackA_Quant,layer_2_int4,1,Tree (full menu),0.0,0,100.0,100.0,1.0,2.0,1.0
+2,MountainCar-v0 (HF),TrackA_Quant,layer_2_int4,1,Nemotron,25.7,0,100.0,100.0,1.0,1.0,1.0
+2,MountainCar-v0 (HF),TrackA_Quant,layer_2_int4,1,Nemotron (shuffled evidence),25.3,0,100.0,100.0,1.0,10.0,1.0
+3,MountainCar-v0 (HF),TrackA_Quant,layer_4_int4,1,Random (full menu),0.0,0,86.37199999999999,87.78200000000001,0.7980495867768594,6.59,0.67
+3,MountainCar-v0 (HF),TrackA_Quant,layer_4_int4,1,Random (same pool),0.0,0,98.897,99.243,0.9874876033057851,3.72,0.97
+3,MountainCar-v0 (HF),TrackA_Quant,layer_4_int4,1,Greedy,0.0,0,100.0,100.0,1.0,7.0,1.0
+3,MountainCar-v0 (HF),TrackA_Quant,layer_4_int4,1,Tree (same pool),0.0,0,100.0,100.0,1.0,2.0,1.0
+3,MountainCar-v0 (HF),TrackA_Quant,layer_4_int4,1,Tree (full menu),0.0,0,100.0,100.0,1.0,3.0,1.0
+3,MountainCar-v0 (HF),TrackA_Quant,layer_4_int4,1,Nemotron,25.5,0,100.0,100.0,1.0,2.0,1.0
+3,MountainCar-v0 (HF),TrackA_Quant,layer_4_int4,1,Nemotron (shuffled evidence),25.7,0,100.0,100.0,1.0,4.0,1.0
+4,MountainCar-v0 (HF),T2_Output,T2_bias_u2_-1.7,1,Random (full menu),0.0,0,45.383,31.511,0.8005641025641025,7.11,0.6
+4,MountainCar-v0 (HF),T2_Output,T2_bias_u2_-1.7,1,Random (same pool),0.0,0,36.397,23.850000000000005,0.4076923076923077,9.05,0.37
+4,MountainCar-v0 (HF),T2_Output,T2_bias_u2_-1.7,1,Greedy,0.0,0,55.6,35.4,1.0,3.0,1.0
+4,MountainCar-v0 (HF),T2_Output,T2_bias_u2_-1.7,1,Tree (same pool),0.0,0,55.6,35.4,1.0,3.0,1.0
+4,MountainCar-v0 (HF),T2_Output,T2_bias_u2_-1.7,1,Tree (full menu),0.0,0,55.6,35.4,1.0,7.0,1.0
+4,MountainCar-v0 (HF),T2_Output,T2_bias_u2_-1.7,1,Nemotron,29.1,0,55.6,35.4,1.0,4.0,1.0
+4,MountainCar-v0 (HF),T2_Output,T2_bias_u2_-1.7,1,Nemotron (shuffled evidence),29.2,0,55.6,35.4,1.0,6.0,1.0
+5,MountainCar-v0 (HF),T2_Output,T2_noisy_out_u0_s1,1,Random (full menu),0.0,0,13.777999999999997,12.459000000000001,0.40265993265993266,9.35,0.3
+5,MountainCar-v0 (HF),T2_Output,T2_noisy_out_u0_s1,1,Random (same pool),0.0,0,29.572999999999997,26.47899999999999,0.8747138047138047,5.53,0.82
+5,MountainCar-v0 (HF),T2_Output,T2_noisy_out_u0_s1,1,Greedy,0.0,0,34.1,30.2,1.0,1.0,1.0
+5,MountainCar-v0 (HF),T2_Output,T2_noisy_out_u0_s1,1,Tree (same pool),0.0,0,34.1,30.2,1.0,1.0,1.0
+5,MountainCar-v0 (HF),T2_Output,T2_noisy_out_u0_s1,1,Tree (full menu),0.0,0,34.1,30.2,1.0,1.0,1.0
+5,MountainCar-v0 (HF),T2_Output,T2_noisy_out_u0_s1,1,Nemotron,29.8,0,34.1,30.2,1.0,1.0,1.0
+5,MountainCar-v0 (HF),T2_Output,T2_noisy_out_u0_s1,1,Nemotron (shuffled evidence),29.7,0,10.5,11.2,0.36026936026936024,11.0,0.0
+6,MountainCar-v0 (HF),T2_Output,T2_noisy_out_u0_s3,0,Random (full menu),0.0,0,54.361000000000004,54.909000000000006,0.8461986301369865,9.5,0.24
+6,MountainCar-v0 (HF),T2_Output,T2_noisy_out_u0_s3,0,Random (same pool),0.0,0,34.1,30.199999999999985,0.0,11.0,0.0
+6,MountainCar-v0 (HF),T2_Output,T2_noisy_out_u0_s3,0,Greedy,0.0,0,34.1,30.2,0.0,11.0,0.0
+6,MountainCar-v0 (HF),T2_Output,T2_noisy_out_u0_s3,0,Tree (same pool),0.0,0,34.1,30.2,0.0,11.0,0.0
+6,MountainCar-v0 (HF),T2_Output,T2_noisy_out_u0_s3,0,Tree (full menu),0.0,0,83.0,59.4,1.0,3.0,1.0
+6,MountainCar-v0 (HF),T2_Output,T2_noisy_out_u0_s3,0,Nemotron,29.4,0,34.1,30.2,0.0,11.0,0.0
+6,MountainCar-v0 (HF),T2_Output,T2_noisy_out_u0_s3,0,Nemotron (shuffled evidence),29.4,0,34.1,30.2,0.0,11.0,0.0
+7,MountainCar-v0 (HF),T2_Output,T2_noisy_out_u2_s5,0,Random (full menu),0.0,0,28.706000000000003,20.899,0.4040408163265306,9.5,0.26
+7,MountainCar-v0 (HF),T2_Output,T2_noisy_out_u2_s5,0,Random (same pool),0.0,0,24.747999999999998,21.878,0.44400000000000006,11.0,0.0
+7,MountainCar-v0 (HF),T2_Output,T2_noisy_out_u2_s5,0,Greedy,0.0,0,36.0,36.9,1.0571428571428572,11.0,0.0
+7,MountainCar-v0 (HF),T2_Output,T2_noisy_out_u2_s5,0,Tree (same pool),0.0,0,36.0,36.9,1.0571428571428572,11.0,0.0
+7,MountainCar-v0 (HF),T2_Output,T2_noisy_out_u2_s5,0,Tree (full menu),0.0,0,51.0,35.6,1.0040816326530613,7.0,1.0
+7,MountainCar-v0 (HF),T2_Output,T2_noisy_out_u2_s5,0,Nemotron,28.4,0,36.0,36.9,1.0571428571428572,11.0,0.0
+7,MountainCar-v0 (HF),T2_Output,T2_noisy_out_u2_s5,0,Nemotron (shuffled evidence),28.7,0,36.0,36.9,1.0571428571428572,11.0,0.0
+8,MountainCar-v0 (HF),T2_Hidden,T2_hidnoise_0_c0.3_s3,0,Random (full menu),0.0,0,84.315,79.10300000000001,0.696264534883721,7.84,0.52
+8,MountainCar-v0 (HF),T2_Hidden,T2_hidnoise_0_c0.3_s3,0,Random (same pool),0.0,0,69.86200000000001,67.271,0.5242877906976742,11.0,0.0
+8,MountainCar-v0 (HF),T2_Hidden,T2_hidnoise_0_c0.3_s3,0,Greedy,0.0,0,74.2,74.3,0.6264534883720929,11.0,0.0
+8,MountainCar-v0 (HF),T2_Hidden,T2_hidnoise_0_c0.3_s3,0,Tree (same pool),0.0,0,74.2,74.3,0.6264534883720929,11.0,0.0
+8,MountainCar-v0 (HF),T2_Hidden,T2_hidnoise_0_c0.3_s3,0,Tree (full menu),0.0,0,36.2,31.2,0.0,11.0,0.0
+8,MountainCar-v0 (HF),T2_Hidden,T2_hidnoise_0_c0.3_s3,0,Nemotron,29.3,0,74.2,74.3,0.6264534883720929,11.0,0.0
+8,MountainCar-v0 (HF),T2_Hidden,T2_hidnoise_0_c0.3_s3,0,Nemotron (shuffled evidence),29.3,0,74.2,74.3,0.6264534883720929,11.0,0.0
+9,MountainCar-v0 (HF),T2_Hidden,T2_hidnoise_0_c1.0_s5,1,Random (full menu),0.0,0,9.872,9.687000000000001,0.7309821428571429,9.29,0.32
+9,MountainCar-v0 (HF),T2_Hidden,T2_hidnoise_0_c1.0_s5,1,Random (same pool),0.0,0,13.417999999999997,12.898,1.0176785714285717,5.53,0.83
+9,MountainCar-v0 (HF),T2_Hidden,T2_hidnoise_0_c1.0_s5,1,Greedy,0.0,0,14.1,12.7,1.0,1.0,1.0
+9,MountainCar-v0 (HF),T2_Hidden,T2_hidnoise_0_c1.0_s5,1,Tree (same pool),0.0,0,14.1,12.7,1.0,1.0,1.0
+9,MountainCar-v0 (HF),T2_Hidden,T2_hidnoise_0_c1.0_s5,1,Tree (full menu),0.0,0,14.1,12.7,1.0,1.0,1.0
+9,MountainCar-v0 (HF),T2_Hidden,T2_hidnoise_0_c1.0_s5,1,Nemotron,29.8,0,14.1,12.7,1.0,1.0,1.0
+9,MountainCar-v0 (HF),T2_Hidden,T2_hidnoise_0_c1.0_s5,1,Nemotron (shuffled evidence),29.8,0,14.1,13.8,1.0982142857142858,6.0,1.0
+10,MountainCar-v0 (HF),T2_Hidden,T2_hidnoise_0_c0.6_s7,1,Random (full menu),0.0,0,23.842999999999996,23.287000000000003,0.4974493927125505,9.47,0.27
+10,MountainCar-v0 (HF),T2_Hidden,T2_hidnoise_0_c0.6_s7,1,Random (same pool),0.0,0,33.516000000000005,32.92999999999999,0.8878542510121457,6.15,0.76
+10,MountainCar-v0 (HF),T2_Hidden,T2_hidnoise_0_c0.6_s7,1,Greedy,0.0,0,36.1,35.7,1.0,7.0,1.0
+10,MountainCar-v0 (HF),T2_Hidden,T2_hidnoise_0_c0.6_s7,1,Tree (same pool),0.0,0,36.1,35.7,1.0,1.0,1.0
+10,MountainCar-v0 (HF),T2_Hidden,T2_hidnoise_0_c0.6_s7,1,Tree (full menu),0.0,0,36.1,35.7,1.0,4.0,1.0
+10,MountainCar-v0 (HF),T2_Hidden,T2_hidnoise_0_c0.6_s7,1,Nemotron,29.3,0,35.7,35.2,0.979757085020243,10.0,1.0
+10,MountainCar-v0 (HF),T2_Hidden,T2_hidnoise_0_c0.6_s7,1,Nemotron (shuffled evidence),29.3,0,36.1,35.7,1.0,4.0,1.0
+11,MountainCar-v0 (HF),T2_Hidden,T2_hidunit_2_u106_stuck,1,Random (full menu),0.0,0,14.42,12.576,0.16,10.16,0.16
+11,MountainCar-v0 (HF),T2_Hidden,T2_hidunit_2_u106_stuck,1,Random (same pool),0.0,0,19.81,14.468,0.38,9.22,0.38
+11,MountainCar-v0 (HF),T2_Hidden,T2_hidunit_2_u106_stuck,1,Greedy,0.0,0,35.0,19.8,1.0,1.0,1.0
+11,MountainCar-v0 (HF),T2_Hidden,T2_hidunit_2_u106_stuck,1,Tree (same pool),0.0,0,35.0,19.8,1.0,1.0,1.0
+11,MountainCar-v0 (HF),T2_Hidden,T2_hidunit_2_u106_stuck,1,Tree (full menu),0.0,0,10.5,11.2,0.0,11.0,0.0
+11,MountainCar-v0 (HF),T2_Hidden,T2_hidunit_2_u106_stuck,1,Nemotron,29.6,0,10.5,11.2,0.0,11.0,0.0
+11,MountainCar-v0 (HF),T2_Hidden,T2_hidunit_2_u106_stuck,1,Nemotron (shuffled evidence),29.4,0,10.5,11.2,0.0,11.0,0.0
+12,CartPole-v1 (HF),TrackA_Quant,global_int5,1,Random (full menu),0.0,0,58.81499999999999,58.818000000000005,0.5763168724279835,8.32,0.47
+12,CartPole-v1 (HF),TrackA_Quant,global_int5,1,Random (same pool),0.0,0,92.90400000000001,92.83200000000001,0.9262551440329219,4.43,0.89
+12,CartPole-v1 (HF),TrackA_Quant,global_int5,1,Greedy,0.0,0,100.0,100.0,1.0,1.0,1.0
+12,CartPole-v1 (HF),TrackA_Quant,global_int5,1,Tree (same pool),0.0,0,100.0,100.0,1.0,1.0,1.0
+12,CartPole-v1 (HF),TrackA_Quant,global_int5,1,Tree (full menu),0.0,0,100.0,100.0,1.0,1.0,1.0
+12,CartPole-v1 (HF),TrackA_Quant,global_int5,1,Nemotron,25.4,0,100.0,100.0,1.0,6.0,1.0
+12,CartPole-v1 (HF),TrackA_Quant,global_int5,1,Nemotron (shuffled evidence),25.7,0,100.0,100.0,1.0,1.0,1.0
+13,CartPole-v1 (HF),TrackA_Quant,layer_0_int4,1,Random (full menu),0.0,0,95.34599999999999,94.867,0.841574074074074,6.66,0.68
+13,CartPole-v1 (HF),TrackA_Quant,layer_0_int4,1,Random (same pool),0.0,0,99.86,99.792,0.9935802469135803,3.16,0.99
+13,CartPole-v1 (HF),TrackA_Quant,layer_0_int4,1,Greedy,0.0,0,100.0,100.0,1.0,6.0,1.0
+13,CartPole-v1 (HF),TrackA_Quant,layer_0_int4,1,Tree (same pool),0.0,0,100.0,100.0,1.0,6.0,1.0
+13,CartPole-v1 (HF),TrackA_Quant,layer_0_int4,1,Tree (full menu),0.0,0,76.3,90.5,0.7067901234567902,11.0,0.0
+13,CartPole-v1 (HF),TrackA_Quant,layer_0_int4,1,Nemotron,24.2,0,100.0,100.0,1.0,3.0,1.0
+13,CartPole-v1 (HF),TrackA_Quant,layer_0_int4,1,Nemotron (shuffled evidence),24.3,0,100.0,100.0,1.0,2.0,1.0
+14,CartPole-v1 (HF),TrackA_Quant,layer_4_int4,1,Random (full menu),0.0,0,26.737000000000002,26.8,0.24845995893223818,10.01,0.2
+14,CartPole-v1 (HF),TrackA_Quant,layer_4_int4,1,Random (same pool),0.0,0,44.493,44.55600000000001,0.43075975359342905,8.96,0.35
+14,CartPole-v1 (HF),TrackA_Quant,layer_4_int4,1,Greedy,0.0,0,100.0,100.0,1.0,7.0,1.0
+14,CartPole-v1 (HF),TrackA_Quant,layer_4_int4,1,Tree (same pool),0.0,0,100.0,100.0,1.0,1.0,1.0
+14,CartPole-v1 (HF),TrackA_Quant,layer_4_int4,1,Tree (full menu),0.0,0,100.0,100.0,1.0,1.0,1.0
+14,CartPole-v1 (HF),TrackA_Quant,layer_4_int4,1,Nemotron,24.1,0,100.0,100.0,1.0,7.0,1.0
+14,CartPole-v1 (HF),TrackA_Quant,layer_4_int4,1,Nemotron (shuffled evidence),24.2,0,13.7,13.8,0.11498973305954825,11.0,0.0
+15,CartPole-v1 (HF),T2_Output,T2_bias_u1_-1.7,0,Random (full menu),0.0,0,51.482000000000006,52.571000000000005,0.5110412371134021,8.81,0.35
+15,CartPole-v1 (HF),T2_Output,T2_bias_u1_-1.7,0,Random (same pool),0.0,0,6.825000000000001,8.426,0.0559381443298969,11.0,0.0
+15,CartPole-v1 (HF),T2_Output,T2_bias_u1_-1.7,0,Greedy,0.0,0,4.0,4.3,0.0134020618556701,11.0,0.0
+15,CartPole-v1 (HF),T2_Output,T2_bias_u1_-1.7,0,Tree (same pool),0.0,0,8.2,10.4,0.07628865979381444,11.0,0.0
+15,CartPole-v1 (HF),T2_Output,T2_bias_u1_-1.7,0,Tree (full menu),0.0,0,100.0,100.0,1.0,1.0,1.0
+15,CartPole-v1 (HF),T2_Output,T2_bias_u1_-1.7,0,Nemotron,28.7,0,8.2,10.4,0.07628865979381444,11.0,0.0
+15,CartPole-v1 (HF),T2_Output,T2_bias_u1_-1.7,0,Nemotron (shuffled evidence),28.7,0,8.2,10.4,0.07628865979381444,11.0,0.0
+16,CartPole-v1 (HF),T2_Output,T2_noisy_out_u0_s1,1,Random (full menu),0.0,0,52.602000000000004,54.063,0.39951633986928115,9.3,0.32
+16,CartPole-v1 (HF),T2_Output,T2_noisy_out_u0_s1,1,Random (same pool),0.0,0,75.97,76.005,0.6863398692810457,6.73,0.68
+16,CartPole-v1 (HF),T2_Output,T2_noisy_out_u0_s1,1,Greedy,0.0,0,25.3,25.4,0.024836601307189524,11.0,0.0
+16,CartPole-v1 (HF),T2_Output,T2_noisy_out_u0_s1,1,Tree (same pool),0.0,0,100.0,100.0,1.0,5.0,1.0
+16,CartPole-v1 (HF),T2_Output,T2_noisy_out_u0_s1,1,Tree (full menu),0.0,0,32.9,34.0,0.13725490196078433,11.0,0.0
+16,CartPole-v1 (HF),T2_Output,T2_noisy_out_u0_s1,1,Nemotron,28.9,0,100.0,100.0,1.0,7.0,1.0
+16,CartPole-v1 (HF),T2_Output,T2_noisy_out_u0_s1,1,Nemotron (shuffled evidence),29.0,0,100.0,100.0,1.0,5.0,1.0
+17,CartPole-v1 (HF),T2_Output,T2_bias_u0_-1.1,1,Random (full menu),0.0,0,97.56200000000001,98.64599999999999,0.9004411764705881,4.61,0.9
+17,CartPole-v1 (HF),T2_Output,T2_bias_u0_-1.1,1,Random (same pool),0.0,0,99.256,99.59200000000001,0.97,3.44,0.97
+17,CartPole-v1 (HF),T2_Output,T2_bias_u0_-1.1,1,Greedy,0.0,0,100.0,100.0,1.0,3.0,1.0
+17,CartPole-v1 (HF),T2_Output,T2_bias_u0_-1.1,1,Tree (same pool),0.0,0,100.0,100.0,1.0,3.0,1.0
+17,CartPole-v1 (HF),T2_Output,T2_bias_u0_-1.1,1,Tree (full menu),0.0,0,100.0,100.0,1.0,5.0,1.0
+17,CartPole-v1 (HF),T2_Output,T2_bias_u0_-1.1,1,Nemotron,29.1,0,100.0,100.0,1.0,1.0,1.0
+17,CartPole-v1 (HF),T2_Output,T2_bias_u0_-1.1,1,Nemotron (shuffled evidence),29.1,0,100.0,100.0,1.0,5.0,1.0
+18,CartPole-v1 (HF),T2_Output,T2_noisy_out_u0_s3,0,Random (full menu),0.0,0,16.959,16.746999999999996,0.616834862385321,9.07,0.39
+18,CartPole-v1 (HF),T2_Output,T2_noisy_out_u0_s3,0,Random (same pool),0.0,0,7.4,6.962999999999999,0.16802752293577977,11.0,0.0
+18,CartPole-v1 (HF),T2_Output,T2_noisy_out_u0_s3,0,Greedy,0.0,0,5.0,4.6,0.05963302752293577,11.0,0.0
+18,CartPole-v1 (HF),T2_Output,T2_noisy_out_u0_s3,0,Tree (same pool),0.0,0,3.5,3.3,0.0,11.0,0.0
+18,CartPole-v1 (HF),T2_Output,T2_noisy_out_u0_s3,0,Tree (full menu),0.0,0,25.2,25.1,1.0,1.0,1.0
+18,CartPole-v1 (HF),T2_Output,T2_noisy_out_u0_s3,0,Nemotron,28.2,0,8.5,8.0,0.21559633027522937,11.0,0.0
+18,CartPole-v1 (HF),T2_Output,T2_noisy_out_u0_s3,0,Nemotron (shuffled evidence),28.3,0,5.0,4.6,0.05963302752293577,11.0,0.0
+19,CartPole-v1 (HF),T2_Hidden,T2_hidnoise_2_c0.3_s1,0,Random (full menu),0.0,0,28.773000000000003,28.755,0.5884174311926607,8.46,0.41
+19,CartPole-v1 (HF),T2_Hidden,T2_hidnoise_2_c0.3_s1,0,Random (same pool),0.0,0,18.570000000000004,11.936000000000003,0.20266055045871564,11.0,0.0
+19,CartPole-v1 (HF),T2_Hidden,T2_hidnoise_2_c0.3_s1,0,Greedy,0.0,0,3.5,3.6,0.01146788990825688,11.0,0.0
+19,CartPole-v1 (HF),T2_Hidden,T2_hidnoise_2_c0.3_s1,0,Tree (same pool),0.0,0,23.9,14.9,0.2706422018348624,11.0,0.0
+19,CartPole-v1 (HF),T2_Hidden,T2_hidnoise_2_c0.3_s1,0,Tree (full menu),0.0,0,46.6,46.7,1.0,1.0,1.0
+19,CartPole-v1 (HF),T2_Hidden,T2_hidnoise_2_c0.3_s1,0,Nemotron,28.8,0,23.9,14.9,0.2706422018348624,11.0,0.0
+19,CartPole-v1 (HF),T2_Hidden,T2_hidnoise_2_c0.3_s1,0,Nemotron (shuffled evidence),28.9,0,23.9,14.9,0.2706422018348624,11.0,0.0
+20,CartPole-v1 (HF),T2_Hidden,T2_hidunit_2_u44_stuck,1,Random (full menu),0.0,0,70.64,70.41199999999999,0.5924517906336089,8.38,0.42
+20,CartPole-v1 (HF),T2_Hidden,T2_hidunit_2_u44_stuck,1,Random (same pool),0.0,0,77.47399999999999,77.20600000000002,0.6860330578512399,6.85,0.65
+20,CartPole-v1 (HF),T2_Hidden,T2_hidunit_2_u44_stuck,1,Greedy,0.0,0,100.0,95.2,0.9338842975206614,7.0,1.0
+20,CartPole-v1 (HF),T2_Hidden,T2_hidunit_2_u44_stuck,1,Tree (same pool),0.0,0,100.0,95.2,0.9338842975206614,7.0,1.0
+20,CartPole-v1 (HF),T2_Hidden,T2_hidunit_2_u44_stuck,1,Tree (full menu),0.0,0,61.7,61.8,0.4738292011019284,11.0,0.0
+20,CartPole-v1 (HF),T2_Hidden,T2_hidunit_2_u44_stuck,1,Nemotron,29.0,0,100.0,95.2,0.9338842975206614,5.0,1.0
+20,CartPole-v1 (HF),T2_Hidden,T2_hidunit_2_u44_stuck,1,Nemotron (shuffled evidence),29.0,0,100.0,95.2,0.9338842975206614,3.0,1.0
+21,CartPole-v1 (HF),T2_Hidden,T2_hidnoise_0_c0.3_s3,1,Random (full menu),0.0,0,40.821999999999996,39.282000000000004,0.6909189189189189,8.35,0.46
+21,CartPole-v1 (HF),T2_Hidden,T2_hidnoise_0_c0.3_s3,1,Random (same pool),0.0,0,41.953,40.190000000000005,0.7400000000000001,7.67,0.62
+21,CartPole-v1 (HF),T2_Hidden,T2_hidnoise_0_c0.3_s3,1,Greedy,0.0,0,38.4,38.1,0.6270270270270271,11.0,0.0
+21,CartPole-v1 (HF),T2_Hidden,T2_hidnoise_0_c0.3_s3,1,Tree (same pool),0.0,0,45.0,42.6,0.8702702702702704,3.0,1.0
+21,CartPole-v1 (HF),T2_Hidden,T2_hidnoise_0_c0.3_s3,1,Tree (full menu),0.0,0,47.2,45.0,1.0,3.0,1.0
+21,CartPole-v1 (HF),T2_Hidden,T2_hidnoise_0_c0.3_s3,1,Nemotron,28.9,0,45.0,42.6,0.8702702702702704,5.0,1.0
+21,CartPole-v1 (HF),T2_Hidden,T2_hidnoise_0_c0.3_s3,1,Nemotron (shuffled evidence),29.0,0,45.0,42.6,0.8702702702702704,4.0,1.0
+22,CartPole-v1 (HF),T2_Hidden,T2_hidnoise_0_c1.0_s5,0,Random (full menu),0.0,0,24.19,28.306000000000004,0.4836625514403292,9.24,0.29
+22,CartPole-v1 (HF),T2_Hidden,T2_hidnoise_0_c1.0_s5,0,Random (same pool),0.0,0,13.020000000000003,13.634,0.18176954732510292,11.0,0.0
+22,CartPole-v1 (HF),T2_Hidden,T2_hidnoise_0_c1.0_s5,0,Greedy,0.0,0,8.7,8.8,0.08230452674897121,11.0,0.0
+22,CartPole-v1 (HF),T2_Hidden,T2_hidnoise_0_c1.0_s5,0,Tree (same pool),0.0,0,8.7,8.8,0.08230452674897121,11.0,0.0
+22,CartPole-v1 (HF),T2_Hidden,T2_hidnoise_0_c1.0_s5,0,Tree (full menu),0.0,0,3.3,4.8,0.0,11.0,0.0
+22,CartPole-v1 (HF),T2_Hidden,T2_hidnoise_0_c1.0_s5,0,Nemotron,28.8,0,8.7,8.8,0.08230452674897121,11.0,0.0
+22,CartPole-v1 (HF),T2_Hidden,T2_hidnoise_0_c1.0_s5,0,Nemotron (shuffled evidence),29.0,0,13.8,14.3,0.19547325102880658,11.0,0.0
+23,Acrobot-v1 (HF),TrackA_Quant,global_int4,1,Random (full menu),0.0,0,9.971,9.473,0.25882513661202183,10.08,0.19
+23,Acrobot-v1 (HF),TrackA_Quant,global_int4,1,Random (same pool),0.0,0,27.117000000000004,24.857999999999997,0.6791803278688525,7.34,0.61
+23,Acrobot-v1 (HF),TrackA_Quant,global_int4,1,Greedy,0.0,0,43.4,36.6,1.0,7.0,1.0
+23,Acrobot-v1 (HF),TrackA_Quant,global_int4,1,Tree (same pool),0.0,0,43.4,36.6,1.0,3.0,1.0
+23,Acrobot-v1 (HF),TrackA_Quant,global_int4,1,Tree (full menu),0.0,0,43.4,36.6,1.0,1.0,1.0
+23,Acrobot-v1 (HF),TrackA_Quant,global_int4,1,Nemotron,25.2,0,43.4,36.6,1.0,3.0,1.0
+23,Acrobot-v1 (HF),TrackA_Quant,global_int4,1,Nemotron (shuffled evidence),25.2,0,43.4,36.6,1.0,3.0,1.0
+24,Acrobot-v1 (HF),TrackA_Quant,layer_4_int4,1,Random (full menu),0.0,0,16.221000000000004,15.12,0.3549295774647888,9.23,0.3
+24,Acrobot-v1 (HF),TrackA_Quant,layer_4_int4,1,Random (same pool),0.0,0,28.79500000000001,28.365,0.6658450704225354,7.69,0.62
+24,Acrobot-v1 (HF),TrackA_Quant,layer_4_int4,1,Greedy,0.0,0,39.2,42.6,1.0,7.0,1.0
+24,Acrobot-v1 (HF),TrackA_Quant,layer_4_int4,1,Tree (same pool),0.0,0,39.2,42.6,1.0,1.0,1.0
+24,Acrobot-v1 (HF),TrackA_Quant,layer_4_int4,1,Tree (full menu),0.0,0,39.2,42.6,1.0,2.0,1.0
+24,Acrobot-v1 (HF),TrackA_Quant,layer_4_int4,1,Nemotron,25.0,0,39.2,42.6,1.0,1.0,1.0
+24,Acrobot-v1 (HF),TrackA_Quant,layer_4_int4,1,Nemotron (shuffled evidence),24.8,0,38.3,38.1,0.8943661971830986,4.0,1.0
+25,Acrobot-v1 (HF),TrackA_Quant,layer_0_int3,0,Random (full menu),0.0,0,12.728000000000002,11.711000000000002,0.3122933333333334,9.26,0.31
+25,Acrobot-v1 (HF),TrackA_Quant,layer_0_int3,0,Random (same pool),0.0,0,1.7689999999999995,0.0,0.0,11.0,0.0
+25,Acrobot-v1 (HF),TrackA_Quant,layer_0_int3,0,Greedy,0.0,0,0.1,0.0,0.0,11.0,0.0
+25,Acrobot-v1 (HF),TrackA_Quant,layer_0_int3,0,Tree (same pool),0.0,0,0.1,0.0,0.0,11.0,0.0
+25,Acrobot-v1 (HF),TrackA_Quant,layer_0_int3,0,Tree (full menu),0.0,0,0.0,0.0,0.0,11.0,0.0
+25,Acrobot-v1 (HF),TrackA_Quant,layer_0_int3,0,Nemotron,24.2,0,0.1,0.0,0.0,11.0,0.0
+25,Acrobot-v1 (HF),TrackA_Quant,layer_0_int3,0,Nemotron (shuffled evidence),24.2,0,2.7,0.0,0.0,11.0,0.0
+26,Acrobot-v1 (HF),TrackA_Quant,layer_2_int3,1,Random (full menu),0.0,0,13.915000000000003,13.15,0.19338235294117645,10.4,0.11
+26,Acrobot-v1 (HF),TrackA_Quant,layer_2_int3,1,Random (same pool),0.0,0,37.769999999999996,36.225,0.5327205882352941,8.99,0.36
+26,Acrobot-v1 (HF),TrackA_Quant,layer_2_int3,1,Greedy,0.0,0,67.7,68.0,1.0,1.0,1.0
+26,Acrobot-v1 (HF),TrackA_Quant,layer_2_int3,1,Tree (same pool),0.0,0,67.7,68.0,1.0,7.0,1.0
+26,Acrobot-v1 (HF),TrackA_Quant,layer_2_int3,1,Tree (full menu),0.0,0,0.0,0.0,0.0,11.0,0.0
+26,Acrobot-v1 (HF),TrackA_Quant,layer_2_int3,1,Nemotron,25.6,0,67.7,68.0,1.0,5.0,1.0
+26,Acrobot-v1 (HF),TrackA_Quant,layer_2_int3,1,Nemotron (shuffled evidence),25.7,0,67.7,68.0,1.0,10.0,1.0
+27,Acrobot-v1 (HF),T2_Output,T2_bias_u2_-1.7,1,Random (full menu),0.0,0,74.70300000000002,74.517,0.05442105263157909,10.56,0.07
+27,Acrobot-v1 (HF),T2_Output,T2_bias_u2_-1.7,1,Random (same pool),0.0,0,78.58799999999998,77.929,0.4135789473684212,8.62,0.4
+27,Acrobot-v1 (HF),T2_Output,T2_bias_u2_-1.7,1,Greedy,0.0,0,84.4,83.5,1.0,1.0,1.0
+27,Acrobot-v1 (HF),T2_Output,T2_bias_u2_-1.7,1,Tree (same pool),0.0,0,84.4,83.5,1.0,1.0,1.0
+27,Acrobot-v1 (HF),T2_Output,T2_bias_u2_-1.7,1,Tree (full menu),0.0,0,84.4,83.5,1.0,2.0,1.0
+27,Acrobot-v1 (HF),T2_Output,T2_bias_u2_-1.7,1,Nemotron,29.0,0,84.4,83.5,1.0,1.0,1.0
+27,Acrobot-v1 (HF),T2_Output,T2_bias_u2_-1.7,1,Nemotron (shuffled evidence),29.1,0,84.4,83.5,1.0,5.0,1.0
+28,Acrobot-v1 (HF),T2_Output,T2_bias_u2_+1.7,1,Random (full menu),0.0,0,26.565,28.078000000000003,0.3867493112947659,9.19,0.32
+28,Acrobot-v1 (HF),T2_Output,T2_bias_u2_+1.7,1,Random (same pool),0.0,0,62.46099999999999,64.43400000000001,0.8875206611570248,5.44,0.85
+28,Acrobot-v1 (HF),T2_Output,T2_bias_u2_+1.7,1,Greedy,0.0,0,72.7,72.6,1.0,1.0,1.0
+28,Acrobot-v1 (HF),T2_Output,T2_bias_u2_+1.7,1,Tree (same pool),0.0,0,72.7,72.6,1.0,1.0,1.0
+28,Acrobot-v1 (HF),T2_Output,T2_bias_u2_+1.7,1,Tree (full menu),0.0,0,72.7,72.6,1.0,1.0,1.0
+28,Acrobot-v1 (HF),T2_Output,T2_bias_u2_+1.7,1,Nemotron,29.6,0,72.7,72.6,1.0,1.0,1.0
+28,Acrobot-v1 (HF),T2_Output,T2_bias_u2_+1.7,1,Nemotron (shuffled evidence),29.5,0,72.7,72.6,1.0,3.0,1.0
+29,Acrobot-v1 (HF),T2_Output,T2_bias_u2_+1.1,1,Random (full menu),0.0,0,56.253,54.968,0.6543809523809524,7.33,0.62
+29,Acrobot-v1 (HF),T2_Output,T2_bias_u2_+1.1,1,Random (same pool),0.0,0,81.339,80.943,0.963607142857143,3.42,1.0
+29,Acrobot-v1 (HF),T2_Output,T2_bias_u2_+1.1,1,Greedy,0.0,0,84.5,84.0,1.0,1.0,1.0
+29,Acrobot-v1 (HF),T2_Output,T2_bias_u2_+1.1,1,Tree (same pool),0.0,0,84.5,84.0,1.0,1.0,1.0
+29,Acrobot-v1 (HF),T2_Output,T2_bias_u2_+1.1,1,Tree (full menu),0.0,0,84.5,84.0,1.0,1.0,1.0
+29,Acrobot-v1 (HF),T2_Output,T2_bias_u2_+1.1,1,Nemotron,29.8,0,84.5,84.0,1.0,1.0,1.0
+29,Acrobot-v1 (HF),T2_Output,T2_bias_u2_+1.1,1,Nemotron (shuffled evidence),29.8,0,71.7,72.2,0.8595238095238096,7.0,1.0
+30,Acrobot-v1 (HF),T2_Output,T2_noisy_out_u0_s9,1,Random (full menu),0.0,0,75.93599999999999,74.45700000000001,0.6202032520325202,9.02,0.39
+30,Acrobot-v1 (HF),T2_Output,T2_noisy_out_u0_s9,1,Random (same pool),0.0,0,83.098,83.19,0.9752032520325205,4.17,0.94
+30,Acrobot-v1 (HF),T2_Output,T2_noisy_out_u0_s9,1,Greedy,0.0,0,84.4,83.8,1.0,3.0,1.0
+30,Acrobot-v1 (HF),T2_Output,T2_noisy_out_u0_s9,1,Tree (same pool),0.0,0,84.4,83.8,1.0,3.0,1.0
+30,Acrobot-v1 (HF),T2_Output,T2_noisy_out_u0_s9,1,Tree (full menu),0.0,0,84.4,83.8,1.0,3.0,1.0
+30,Acrobot-v1 (HF),T2_Output,T2_noisy_out_u0_s9,1,Nemotron,29.3,0,84.4,83.8,1.0,2.0,1.0
+30,Acrobot-v1 (HF),T2_Output,T2_noisy_out_u0_s9,1,Nemotron (shuffled evidence),29.1,0,82.7,83.0,0.9674796747967481,6.0,1.0
+31,Acrobot-v1 (HF),T2_Hidden,T2_hidnoise_0_c1.0_s5,1,Random (full menu),0.0,0,59.632,61.412,0.39967078189300403,9.35,0.27
+31,Acrobot-v1 (HF),T2_Hidden,T2_hidnoise_0_c1.0_s5,1,Random (same pool),0.0,0,72.047,70.861,0.7885185185185183,5.63,0.81
+31,Acrobot-v1 (HF),T2_Hidden,T2_hidnoise_0_c1.0_s5,1,Greedy,0.0,0,73.0,70.5,0.7736625514403291,1.0,1.0
+31,Acrobot-v1 (HF),T2_Hidden,T2_hidnoise_0_c1.0_s5,1,Tree (same pool),0.0,0,73.0,70.5,0.7736625514403291,1.0,1.0
+31,Acrobot-v1 (HF),T2_Hidden,T2_hidnoise_0_c1.0_s5,1,Tree (full menu),0.0,0,73.0,70.5,0.7736625514403291,1.0,1.0
+31,Acrobot-v1 (HF),T2_Hidden,T2_hidnoise_0_c1.0_s5,1,Nemotron,29.3,0,73.0,70.5,0.7736625514403291,4.0,1.0
+31,Acrobot-v1 (HF),T2_Hidden,T2_hidnoise_0_c1.0_s5,1,Nemotron (shuffled evidence),29.2,0,78.0,76.0,1.0,1.0,1.0
+32,Acrobot-v1 (HF),T2_Hidden,T2_hidnoise_0_c1.0_s17,1,Random (full menu),0.0,0,14.812999999999999,13.663,0.2059548611111111,10.21,0.13
+32,Acrobot-v1 (HF),T2_Hidden,T2_hidnoise_0_c1.0_s17,1,Random (same pool),0.0,0,37.513999999999996,35.568000000000005,0.58625,8.45,0.46
+32,Acrobot-v1 (HF),T2_Hidden,T2_hidnoise_0_c1.0_s17,1,Greedy,0.0,0,61.3,59.4,1.0,3.0,1.0
+32,Acrobot-v1 (HF),T2_Hidden,T2_hidnoise_0_c1.0_s17,1,Tree (same pool),0.0,0,61.3,59.4,1.0,3.0,1.0
+32,Acrobot-v1 (HF),T2_Hidden,T2_hidnoise_0_c1.0_s17,1,Tree (full menu),0.0,0,61.3,59.4,1.0,1.0,1.0
+32,Acrobot-v1 (HF),T2_Hidden,T2_hidnoise_0_c1.0_s17,1,Nemotron,29.7,0,61.3,59.4,1.0,3.0,1.0
+32,Acrobot-v1 (HF),T2_Hidden,T2_hidnoise_0_c1.0_s17,1,Nemotron (shuffled evidence),29.7,0,32.9,24.6,0.3958333333333333,11.0,0.0
+33,Acrobot-v1 (HF),T2_Hidden,T2_hidnoise_0_c1.0_s21,1,Random (full menu),0.0,0,4.4239999999999995,7.093999999999999,0.2895510204081633,8.86,0.34
+33,Acrobot-v1 (HF),T2_Hidden,T2_hidnoise_0_c1.0_s21,1,Random (same pool),0.0,0,10.708000000000002,17.734999999999996,0.7238775510204082,6.09,0.79
+33,Acrobot-v1 (HF),T2_Hidden,T2_hidnoise_0_c1.0_s21,1,Greedy,0.0,0,14.0,24.5,1.0,3.0,1.0
+33,Acrobot-v1 (HF),T2_Hidden,T2_hidnoise_0_c1.0_s21,1,Tree (same pool),0.0,0,14.0,24.5,1.0,3.0,1.0
+33,Acrobot-v1 (HF),T2_Hidden,T2_hidnoise_0_c1.0_s21,1,Tree (full menu),0.0,0,0.0,0.0,0.0,11.0,0.0
+33,Acrobot-v1 (HF),T2_Hidden,T2_hidnoise_0_c1.0_s21,1,Nemotron,29.6,0,14.0,24.5,1.0,3.0,1.0
+33,Acrobot-v1 (HF),T2_Hidden,T2_hidnoise_0_c1.0_s21,1,Nemotron (shuffled evidence),29.6,0,13.9,22.1,0.9020408163265307,1.0,1.0

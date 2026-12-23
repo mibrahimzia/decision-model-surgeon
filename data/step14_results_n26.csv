@@ -1,0 +1,211 @@
+VarIdx,Env,Track,Fault,Method,Val,Test,RecFrac,RunsTo80,ModelSecs,RunsToOracle
+0,MountainCar-v0 (HF),TrackA_Quant,global_int4,Random,15.216,11.96,0.3565217391304348,9.78,0.0,
+0,MountainCar-v0 (HF),TrackA_Quant,global_int4,Telemetry-Greedy,10.5,11.2,0.33110367892976583,11.0,0.0,11.0
+0,MountainCar-v0 (HF),TrackA_Quant,global_int4,Decision-Tree (LOO),17.0,15.1,0.4615384615384615,11.0,0.0,11.0
+0,MountainCar-v0 (HF),TrackA_Quant,global_int4,"Nemotron (real, shuffled)",10.5,11.2,0.33110367892976583,11.0,17.0,11.0
+0,MountainCar-v0 (HF),TrackA_Quant,global_int4,Nemotron (shuffled evidence),10.5,11.2,0.33110367892976583,11.0,17.8,11.0
+0,MountainCar-v0 (HF),TrackA_Quant,global_int4,Nemotron (neutral labels),10.5,11.2,0.33110367892976583,11.0,15.5,11.0
+0,MountainCar-v0 (HF),TrackA_Quant,global_int4,Oracle,42.3,31.2,1.0,1.0,0.0,1.0
+1,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u0_-0.8,Random,65.85600000000001,68.506,0.5487965616045846,10.08,0.0,
+1,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u0_-0.8,Telemetry-Greedy,86.5,93.9,0.9126074498567336,11.0,0.0,11.0
+1,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u0_-0.8,Decision-Tree (LOO),86.5,93.9,0.9126074498567336,11.0,0.0,11.0
+1,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u0_-0.8,"Nemotron (real, shuffled)",86.5,93.9,0.9126074498567336,11.0,20.9,11.0
+1,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u0_-0.8,Nemotron (shuffled evidence),86.5,93.9,0.9126074498567336,11.0,20.2,11.0
+1,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u0_-0.8,Nemotron (neutral labels),86.5,93.9,0.9126074498567336,11.0,17.6,11.0
+1,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u0_-0.8,Oracle,100.0,100.0,1.0,1.0,0.0,1.0
+2,MountainCar-v0 (HF),TrackB_Known_Scale,scale_dn_4_u0_0.6,Random,9.654,6.297999999999999,0.19521885521885518,10.74,0.0,
+2,MountainCar-v0 (HF),TrackB_Known_Scale,scale_dn_4_u0_0.6,Telemetry-Greedy,34.1,30.2,1.0,1.0,0.0,1.0
+2,MountainCar-v0 (HF),TrackB_Known_Scale,scale_dn_4_u0_0.6,Decision-Tree (LOO),34.1,30.2,1.0,1.0,0.0,1.0
+2,MountainCar-v0 (HF),TrackB_Known_Scale,scale_dn_4_u0_0.6,"Nemotron (real, shuffled)",34.1,30.2,1.0,1.0,20.1,1.0
+2,MountainCar-v0 (HF),TrackB_Known_Scale,scale_dn_4_u0_0.6,Nemotron (shuffled evidence),34.1,30.2,1.0,8.0,20.2,8.0
+2,MountainCar-v0 (HF),TrackB_Known_Scale,scale_dn_4_u0_0.6,Nemotron (neutral labels),34.1,30.2,1.0,1.0,18.0,1.0
+2,MountainCar-v0 (HF),TrackB_Known_Scale,scale_dn_4_u0_0.6,Oracle,34.1,30.2,1.0,1.0,0.0,1.0
+3,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u0_+0.8,Random,77.882,69.144,0.5303500761035008,8.58,0.0,
+3,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u0_+0.8,Telemetry-Greedy,100.0,100.0,1.0,2.0,0.0,2.0
+3,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u0_+0.8,Decision-Tree (LOO),100.0,100.0,1.0,1.0,0.0,3.0
+3,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u0_+0.8,"Nemotron (real, shuffled)",100.0,100.0,1.0,6.0,20.6,6.0
+3,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u0_+0.8,Nemotron (shuffled evidence),100.0,100.0,1.0,6.0,20.5,6.0
+3,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u0_+0.8,Nemotron (neutral labels),100.0,100.0,1.0,3.0,18.4,3.0
+3,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u0_+0.8,Oracle,100.0,100.0,1.0,1.0,0.0,1.0
+4,MountainCar-v0 (HF),TrackB_Known_Scale,scale_up_4_u0_0.6,Random,52.346000000000004,53.162,0.7863698630136987,9.86,0.0,
+4,MountainCar-v0 (HF),TrackB_Known_Scale,scale_up_4_u0_0.6,Telemetry-Greedy,41.6,35.3,0.17465753424657526,11.0,0.0,11.0
+4,MountainCar-v0 (HF),TrackB_Known_Scale,scale_up_4_u0_0.6,Decision-Tree (LOO),83.0,59.4,1.0,3.0,0.0,3.0
+4,MountainCar-v0 (HF),TrackB_Known_Scale,scale_up_4_u0_0.6,"Nemotron (real, shuffled)",41.6,35.3,0.17465753424657526,11.0,20.4,11.0
+4,MountainCar-v0 (HF),TrackB_Known_Scale,scale_up_4_u0_0.6,Nemotron (shuffled evidence),57.3,63.1,1.1267123287671235,11.0,20.4,11.0
+4,MountainCar-v0 (HF),TrackB_Known_Scale,scale_up_4_u0_0.6,Nemotron (neutral labels),45.2,60.2,1.0273972602739727,11.0,17.9,11.0
+4,MountainCar-v0 (HF),TrackB_Known_Scale,scale_up_4_u0_0.6,Oracle,83.0,59.4,1.0,1.0,0.0,1.0
+5,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u0_-1.4,Random,54.535999999999994,56.268,0.8927397260273974,9.84,0.0,
+5,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u0_-1.4,Telemetry-Greedy,64.4,57.5,0.9349315068493151,11.0,0.0,11.0
+5,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u0_-1.4,Decision-Tree (LOO),83.0,59.4,1.0,3.0,0.0,3.0
+5,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u0_-1.4,"Nemotron (real, shuffled)",64.4,57.5,0.9349315068493151,11.0,20.4,11.0
+5,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u0_-1.4,Nemotron (shuffled evidence),64.4,57.5,0.9349315068493151,11.0,20.4,11.0
+5,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u0_-1.4,Nemotron (neutral labels),64.4,57.5,0.9349315068493151,11.0,17.9,11.0
+5,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u0_-1.4,Oracle,83.0,59.4,1.0,1.0,0.0,1.0
+6,MountainCar-v0 (HF),TrackA_Quant,layer_0_int2,Random,20.283999999999995,20.402,0.4751068883610452,8.56,0.0,
+6,MountainCar-v0 (HF),TrackA_Quant,layer_0_int2,Telemetry-Greedy,35.1,35.1,0.824228028503563,2.0,0.0,11.0
+6,MountainCar-v0 (HF),TrackA_Quant,layer_0_int2,Decision-Tree (LOO),40.7,42.5,1.0,2.0,0.0,3.0
+6,MountainCar-v0 (HF),TrackA_Quant,layer_0_int2,"Nemotron (real, shuffled)",35.1,35.1,0.824228028503563,6.0,17.8,11.0
+6,MountainCar-v0 (HF),TrackA_Quant,layer_0_int2,Nemotron (shuffled evidence),35.1,35.1,0.824228028503563,8.0,17.8,11.0
+6,MountainCar-v0 (HF),TrackA_Quant,layer_0_int2,Nemotron (neutral labels),35.1,35.1,0.824228028503563,2.0,15.0,11.0
+6,MountainCar-v0 (HF),TrackA_Quant,layer_0_int2,Oracle,40.7,42.5,1.0,1.0,0.0,1.0
+7,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u0_+1.4,Random,56.023999999999994,39.227999999999994,0.32774336283185845,9.92,0.0,
+7,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u0_+1.4,Telemetry-Greedy,100.0,100.0,1.0,4.0,0.0,4.0
+7,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u0_+1.4,Decision-Tree (LOO),100.0,100.0,1.0,4.0,0.0,4.0
+7,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u0_+1.4,"Nemotron (real, shuffled)",100.0,100.0,1.0,1.0,20.4,1.0
+7,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u0_+1.4,Nemotron (shuffled evidence),100.0,100.0,1.0,6.0,20.4,7.0
+7,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u0_+1.4,Nemotron (neutral labels),100.0,100.0,1.0,4.0,18.2,4.0
+7,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u0_+1.4,Oracle,100.0,100.0,1.0,1.0,0.0,1.0
+8,MountainCar-v0 (HF),TrackB_Known_Scale,scale_up_4_u0_1.2,Random,52.006,51.141999999999996,0.717191780821918,9.72,0.0,
+8,MountainCar-v0 (HF),TrackB_Known_Scale,scale_up_4_u0_1.2,Telemetry-Greedy,41.6,35.3,0.17465753424657526,11.0,0.0,11.0
+8,MountainCar-v0 (HF),TrackB_Known_Scale,scale_up_4_u0_1.2,Decision-Tree (LOO),83.0,59.4,1.0,3.0,0.0,3.0
+8,MountainCar-v0 (HF),TrackB_Known_Scale,scale_up_4_u0_1.2,"Nemotron (real, shuffled)",57.3,63.1,1.1267123287671235,11.0,20.4,11.0
+8,MountainCar-v0 (HF),TrackB_Known_Scale,scale_up_4_u0_1.2,Nemotron (shuffled evidence),41.6,35.3,0.17465753424657526,11.0,20.5,11.0
+8,MountainCar-v0 (HF),TrackB_Known_Scale,scale_up_4_u0_1.2,Nemotron (neutral labels),57.3,63.1,1.1267123287671235,11.0,18.0,11.0
+8,MountainCar-v0 (HF),TrackB_Known_Scale,scale_up_4_u0_1.2,Oracle,83.0,59.4,1.0,1.0,0.0,1.0
+9,MountainCar-v0 (HF),TrackB_Known_Scale,scale_dn_4_u1_0.6,Random,6.56,5.6339999999999995,0.041969543147208126,10.78,0.0,
+9,MountainCar-v0 (HF),TrackB_Known_Scale,scale_dn_4_u1_0.6,Telemetry-Greedy,100.0,100.0,1.0,1.0,0.0,1.0
+9,MountainCar-v0 (HF),TrackB_Known_Scale,scale_dn_4_u1_0.6,Decision-Tree (LOO),100.0,100.0,1.0,1.0,0.0,1.0
+9,MountainCar-v0 (HF),TrackB_Known_Scale,scale_dn_4_u1_0.6,"Nemotron (real, shuffled)",100.0,100.0,1.0,1.0,20.1,1.0
+9,MountainCar-v0 (HF),TrackB_Known_Scale,scale_dn_4_u1_0.6,Nemotron (shuffled evidence),100.0,100.0,1.0,1.0,20.1,1.0
+9,MountainCar-v0 (HF),TrackB_Known_Scale,scale_dn_4_u1_0.6,Nemotron (neutral labels),100.0,100.0,1.0,1.0,17.9,1.0
+9,MountainCar-v0 (HF),TrackB_Known_Scale,scale_dn_4_u1_0.6,Oracle,100.0,100.0,1.0,1.0,0.0,1.0
+10,MountainCar-v0 (HF),TrackA_Quant,layer_2_int2,Random,20.404,15.360000000000003,0.27811447811447815,10.54,0.0,
+10,MountainCar-v0 (HF),TrackA_Quant,layer_2_int2,Telemetry-Greedy,35.9,36.8,1.0,1.0,0.0,1.0
+10,MountainCar-v0 (HF),TrackA_Quant,layer_2_int2,Decision-Tree (LOO),24.3,21.2,0.4747474747474748,11.0,0.0,11.0
+10,MountainCar-v0 (HF),TrackA_Quant,layer_2_int2,"Nemotron (real, shuffled)",35.9,36.8,1.0,9.0,18.5,9.0
+10,MountainCar-v0 (HF),TrackA_Quant,layer_2_int2,Nemotron (shuffled evidence),35.9,36.8,1.0,8.0,18.4,8.0
+10,MountainCar-v0 (HF),TrackA_Quant,layer_2_int2,Nemotron (neutral labels),24.3,21.2,0.4747474747474748,11.0,15.6,11.0
+10,MountainCar-v0 (HF),TrackA_Quant,layer_2_int2,Oracle,35.9,36.8,1.0,1.0,0.0,1.0
+11,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u1_+0.8,Random,45.38399999999999,44.076,0.432243654822335,9.12,0.0,
+11,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u1_+0.8,Telemetry-Greedy,100.0,100.0,1.0,10.0,0.0,10.0
+11,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u1_+0.8,Decision-Tree (LOO),100.0,100.0,1.0,1.0,0.0,1.0
+11,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u1_+0.8,"Nemotron (real, shuffled)",100.0,100.0,1.0,10.0,20.2,10.0
+11,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u1_+0.8,Nemotron (shuffled evidence),100.0,100.0,1.0,9.0,20.2,9.0
+11,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u1_+0.8,Nemotron (neutral labels),100.0,100.0,1.0,7.0,18.1,7.0
+11,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u1_+0.8,Oracle,100.0,100.0,1.0,1.0,0.0,1.0
+12,MountainCar-v0 (HF),TrackA_Quant,layer_4_int3,Random,50.256000000000014,56.123999999999995,0.4410169491525423,10.52,0.0,
+12,MountainCar-v0 (HF),TrackA_Quant,layer_4_int3,Telemetry-Greedy,86.3,95.7,1.0,7.0,0.0,7.0
+12,MountainCar-v0 (HF),TrackA_Quant,layer_4_int3,Decision-Tree (LOO),35.9,50.1,0.3559322033898305,11.0,0.0,11.0
+12,MountainCar-v0 (HF),TrackA_Quant,layer_4_int3,"Nemotron (real, shuffled)",86.3,95.7,1.0,3.0,18.3,3.0
+12,MountainCar-v0 (HF),TrackA_Quant,layer_4_int3,Nemotron (shuffled evidence),86.3,95.7,1.0,5.0,18.2,5.0
+12,MountainCar-v0 (HF),TrackA_Quant,layer_4_int3,Nemotron (neutral labels),86.3,95.7,1.0,2.0,15.4,2.0
+12,MountainCar-v0 (HF),TrackA_Quant,layer_4_int3,Oracle,86.3,95.7,1.0,1.0,0.0,1.0
+13,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u1_+1.4,Random,31.4,31.02,0.2996954314720813,9.32,0.0,
+13,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u1_+1.4,Telemetry-Greedy,100.0,100.0,1.0,3.0,0.0,3.0
+13,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u1_+1.4,Decision-Tree (LOO),100.0,100.0,1.0,1.0,0.0,1.0
+13,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u1_+1.4,"Nemotron (real, shuffled)",100.0,100.0,1.0,3.0,20.2,3.0
+13,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u1_+1.4,Nemotron (shuffled evidence),10.5,11.2,0.09847715736040609,11.0,20.2,11.0
+13,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u1_+1.4,Nemotron (neutral labels),100.0,100.0,1.0,2.0,18.1,2.0
+13,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u1_+1.4,Oracle,100.0,100.0,1.0,1.0,0.0,1.0
+14,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u2_-0.8,Random,73.516,62.13399999999999,0.4138390092879258,8.58,0.0,
+14,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u2_-0.8,Telemetry-Greedy,61.6,44.2,0.13622291021671834,11.0,0.0,11.0
+14,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u2_-0.8,Decision-Tree (LOO),61.6,44.2,0.13622291021671834,11.0,0.0,11.0
+14,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u2_-0.8,"Nemotron (real, shuffled)",61.6,44.2,0.13622291021671834,11.0,20.4,11.0
+14,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u2_-0.8,Nemotron (shuffled evidence),95.0,94.9,0.9210526315789476,2.0,20.5,11.0
+14,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u2_-0.8,Nemotron (neutral labels),61.6,44.2,0.13622291021671834,11.0,18.3,11.0
+14,MountainCar-v0 (HF),TrackB_Known_Bias,bias_4_u2_-0.8,Oracle,100.0,100.0,1.0,1.0,0.0,1.0
+15,CartPole-v1 (HF),TrackA_Quant,global_int4,Random,19.764,22.528,0.1971463714637146,10.66,0.0,
+15,CartPole-v1 (HF),TrackA_Quant,global_int4,Telemetry-Greedy,58.1,81.5,0.922509225092251,11.0,0.0,11.0
+15,CartPole-v1 (HF),TrackA_Quant,global_int4,Decision-Tree (LOO),7.9,7.7,0.014760147601476018,11.0,0.0,11.0
+15,CartPole-v1 (HF),TrackA_Quant,global_int4,"Nemotron (real, shuffled)",58.1,81.5,0.922509225092251,11.0,17.3,11.0
+15,CartPole-v1 (HF),TrackA_Quant,global_int4,Nemotron (shuffled evidence),92.1,87.8,1.0,3.0,17.5,3.0
+15,CartPole-v1 (HF),TrackA_Quant,global_int4,Nemotron (neutral labels),58.1,81.5,0.922509225092251,11.0,14.8,11.0
+15,CartPole-v1 (HF),TrackA_Quant,global_int4,Oracle,92.1,87.8,1.0,1.0,0.0,1.0
+16,CartPole-v1 (HF),TrackA_Quant,global_int3,Random,22.006,24.239999999999995,0.403579418344519,8.98,0.0,
+16,CartPole-v1 (HF),TrackA_Quant,global_int3,Telemetry-Greedy,21.9,28.3,0.4944071588366891,11.0,0.0,11.0
+16,CartPole-v1 (HF),TrackA_Quant,global_int3,Decision-Tree (LOO),43.7,50.9,1.0,1.0,0.0,1.0
+16,CartPole-v1 (HF),TrackA_Quant,global_int3,"Nemotron (real, shuffled)",42.1,39.6,0.7472035794183446,4.0,17.9,11.0
+16,CartPole-v1 (HF),TrackA_Quant,global_int3,Nemotron (shuffled evidence),8.9,6.8,0.013422818791946301,11.0,17.7,11.0
+16,CartPole-v1 (HF),TrackA_Quant,global_int3,Nemotron (neutral labels),42.1,39.6,0.7472035794183446,2.0,14.8,11.0
+16,CartPole-v1 (HF),TrackA_Quant,global_int3,Oracle,43.7,50.9,1.0,1.0,0.0,1.0
+17,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u0_+0.8,Random,61.07,61.220000000000006,0.5807567567567566,7.98,0.0,
+17,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u0_+0.8,Telemetry-Greedy,5.2,7.5,0.0,11.0,0.0,11.0
+17,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u0_+0.8,Decision-Tree (LOO),23.7,24.0,0.1783783783783784,11.0,0.0,11.0
+17,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u0_+0.8,"Nemotron (real, shuffled)",5.2,7.5,0.0,11.0,20.0,11.0
+17,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u0_+0.8,Nemotron (shuffled evidence),5.2,7.5,0.0,11.0,20.0,11.0
+17,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u0_+0.8,Nemotron (neutral labels),5.2,7.5,0.0,11.0,17.0,11.0
+17,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u0_+0.8,Oracle,100.0,100.0,1.0,1.0,0.0,1.0
+18,CartPole-v1 (HF),TrackA_Quant,layer_0_int3,Random,29.146,30.798,0.6142483660130719,7.22,0.0,
+18,CartPole-v1 (HF),TrackA_Quant,layer_0_int3,Telemetry-Greedy,15.0,21.9,0.03267973856209149,11.0,0.0,11.0
+18,CartPole-v1 (HF),TrackA_Quant,layer_0_int3,Decision-Tree (LOO),31.7,35.2,0.9019607843137255,7.0,0.0,11.0
+18,CartPole-v1 (HF),TrackA_Quant,layer_0_int3,"Nemotron (real, shuffled)",15.0,21.9,0.03267973856209149,11.0,17.0,11.0
+18,CartPole-v1 (HF),TrackA_Quant,layer_0_int3,Nemotron (shuffled evidence),18.0,25.1,0.24183006535947724,11.0,17.0,11.0
+18,CartPole-v1 (HF),TrackA_Quant,layer_0_int3,Nemotron (neutral labels),18.9,25.6,0.27450980392156876,11.0,14.2,11.0
+18,CartPole-v1 (HF),TrackA_Quant,layer_0_int3,Oracle,34.9,36.7,1.0,1.0,0.0,1.0
+19,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u0_-1.4,Random,79.59599999999999,80.064,0.7046518518518519,6.68,0.0,
+19,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u0_-1.4,Telemetry-Greedy,32.6,32.5,0.0,11.0,0.0,11.0
+19,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u0_-1.4,Decision-Tree (LOO),100.0,100.0,1.0,5.0,0.0,5.0
+19,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u0_-1.4,"Nemotron (real, shuffled)",40.1,43.7,0.16592592592592598,11.0,20.0,11.0
+19,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u0_-1.4,Nemotron (shuffled evidence),33.3,33.3,0.01185185185185181,11.0,20.0,11.0
+19,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u0_-1.4,Nemotron (neutral labels),40.1,43.7,0.16592592592592598,11.0,16.6,11.0
+19,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u0_-1.4,Oracle,100.0,100.0,1.0,1.0,0.0,1.0
+20,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u0_+1.4,Random,52.552,53.013999999999996,0.514105480868666,8.78,0.0,
+20,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u0_+1.4,Telemetry-Greedy,3.0,3.3,0.0,11.0,0.0,11.0
+20,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u0_+1.4,Decision-Tree (LOO),100.0,100.0,1.0,1.0,0.0,1.0
+20,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u0_+1.4,"Nemotron (real, shuffled)",3.0,3.3,0.0,11.0,20.0,11.0
+20,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u0_+1.4,Nemotron (shuffled evidence),3.0,3.3,0.0,11.0,20.0,11.0
+20,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u0_+1.4,Nemotron (neutral labels),3.0,3.3,0.0,11.0,17.0,11.0
+20,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u0_+1.4,Oracle,100.0,100.0,1.0,1.0,0.0,1.0
+21,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u1_-0.8,Random,60.93800000000001,61.198,0.5805189189189189,8.04,0.0,
+21,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u1_-0.8,Telemetry-Greedy,5.2,7.5,0.0,11.0,0.0,11.0
+21,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u1_-0.8,Decision-Tree (LOO),23.7,24.0,0.1783783783783784,11.0,0.0,11.0
+21,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u1_-0.8,"Nemotron (real, shuffled)",5.2,7.5,0.0,11.0,19.9,11.0
+21,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u1_-0.8,Nemotron (shuffled evidence),5.2,7.5,0.0,11.0,20.0,11.0
+21,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u1_-0.8,Nemotron (neutral labels),5.2,7.5,0.0,11.0,17.0,11.0
+21,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u1_-0.8,Oracle,100.0,100.0,1.0,1.0,0.0,1.0
+22,CartPole-v1 (HF),TrackA_Quant,layer_4_int3,Random,25.05,28.944000000000003,0.2712205128205128,10.22,0.0,
+22,CartPole-v1 (HF),TrackA_Quant,layer_4_int3,Telemetry-Greedy,100.0,100.0,1.0,8.0,0.0,8.0
+22,CartPole-v1 (HF),TrackA_Quant,layer_4_int3,Decision-Tree (LOO),100.0,100.0,1.0,1.0,0.0,1.0
+22,CartPole-v1 (HF),TrackA_Quant,layer_4_int3,"Nemotron (real, shuffled)",100.0,100.0,1.0,4.0,17.9,4.0
+22,CartPole-v1 (HF),TrackA_Quant,layer_4_int3,Nemotron (shuffled evidence),20.5,20.6,0.18564102564102566,11.0,17.8,11.0
+22,CartPole-v1 (HF),TrackA_Quant,layer_4_int3,Nemotron (neutral labels),100.0,100.0,1.0,4.0,15.1,4.0
+22,CartPole-v1 (HF),TrackA_Quant,layer_4_int3,Oracle,100.0,100.0,1.0,1.0,0.0,1.0
+23,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u1_-1.4,Random,60.903999999999996,61.382,0.600641158221303,8.34,0.0,
+23,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u1_-1.4,Telemetry-Greedy,3.0,3.3,0.0,11.0,0.0,11.0
+23,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u1_-1.4,Decision-Tree (LOO),100.0,100.0,1.0,1.0,0.0,1.0
+23,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u1_-1.4,"Nemotron (real, shuffled)",3.0,3.3,0.0,11.0,20.0,11.0
+23,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u1_-1.4,Nemotron (shuffled evidence),3.0,3.3,0.0,11.0,20.0,11.0
+23,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u1_-1.4,Nemotron (neutral labels),3.0,3.3,0.0,11.0,17.0,11.0
+23,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u1_-1.4,Oracle,100.0,100.0,1.0,1.0,0.0,1.0
+24,CartPole-v1 (HF),TrackA_Quant,layer_4_int2,Random,5.222,5.239999999999998,0.16610169491525426,10.42,0.0,
+24,CartPole-v1 (HF),TrackA_Quant,layer_4_int2,Telemetry-Greedy,20.0,20.0,1.0,5.0,0.0,5.0
+24,CartPole-v1 (HF),TrackA_Quant,layer_4_int2,Decision-Tree (LOO),20.0,20.0,1.0,8.0,0.0,8.0
+24,CartPole-v1 (HF),TrackA_Quant,layer_4_int2,"Nemotron (real, shuffled)",20.0,20.0,1.0,4.0,17.9,4.0
+24,CartPole-v1 (HF),TrackA_Quant,layer_4_int2,Nemotron (shuffled evidence),3.8,3.9,0.09039548022598871,11.0,17.9,11.0
+24,CartPole-v1 (HF),TrackA_Quant,layer_4_int2,Nemotron (neutral labels),20.0,20.0,1.0,5.0,14.8,5.0
+24,CartPole-v1 (HF),TrackA_Quant,layer_4_int2,Oracle,20.0,20.0,1.0,1.0,0.0,1.0
+25,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u1_+1.4,Random,86.86399999999999,87.806,0.8193481481481482,6.26,0.0,
+25,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u1_+1.4,Telemetry-Greedy,32.6,32.5,0.0,11.0,0.0,11.0
+25,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u1_+1.4,Decision-Tree (LOO),100.0,100.0,1.0,5.0,0.0,5.0
+25,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u1_+1.4,"Nemotron (real, shuffled)",34.2,34.0,0.022222222222222223,11.0,19.9,11.0
+25,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u1_+1.4,Nemotron (shuffled evidence),34.2,34.0,0.022222222222222223,11.0,20.1,11.0
+25,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u1_+1.4,Nemotron (neutral labels),40.1,43.7,0.16592592592592598,11.0,16.6,11.0
+25,CartPole-v1 (HF),TrackB_Known_Bias,bias_4_u1_+1.4,Oracle,100.0,100.0,1.0,1.0,0.0,1.0
+26,CartPole-v1 (HF),TrackB_Unfamiliar,noisy_row_u0_s0,Random,41.988,40.476,0.41796208530805695,9.16,0.0,
+26,CartPole-v1 (HF),TrackB_Unfamiliar,noisy_row_u0_s0,Telemetry-Greedy,4.8,5.2,0.0,11.0,0.0,11.0
+26,CartPole-v1 (HF),TrackB_Unfamiliar,noisy_row_u0_s0,Decision-Tree (LOO),38.6,38.0,0.3886255924170616,11.0,0.0,11.0
+26,CartPole-v1 (HF),TrackB_Unfamiliar,noisy_row_u0_s0,"Nemotron (real, shuffled)",4.8,5.2,0.0,11.0,19.9,11.0
+26,CartPole-v1 (HF),TrackB_Unfamiliar,noisy_row_u0_s0,Nemotron (shuffled evidence),4.8,5.2,0.0,11.0,19.8,11.0
+26,CartPole-v1 (HF),TrackB_Unfamiliar,noisy_row_u0_s0,Nemotron (neutral labels),4.8,5.2,0.0,11.0,17.2,11.0
+26,CartPole-v1 (HF),TrackB_Unfamiliar,noisy_row_u0_s0,Oracle,93.5,89.6,1.0,1.0,0.0,1.0
+27,CartPole-v1 (HF),TrackB_Unfamiliar,noisy_row_u0_s1,Random,54.88399999999999,55.31999999999999,0.5393814432989691,8.56,0.0,
+27,CartPole-v1 (HF),TrackB_Unfamiliar,noisy_row_u0_s1,Telemetry-Greedy,2.8,3.0,0.0,11.0,0.0,11.0
+27,CartPole-v1 (HF),TrackB_Unfamiliar,noisy_row_u0_s1,Decision-Tree (LOO),100.0,100.0,1.0,1.0,0.0,2.0
+27,CartPole-v1 (HF),TrackB_Unfamiliar,noisy_row_u0_s1,"Nemotron (real, shuffled)",2.8,3.0,0.0,11.0,20.0,11.0
+27,CartPole-v1 (HF),TrackB_Unfamiliar,noisy_row_u0_s1,Nemotron (shuffled evidence),2.8,3.0,0.0,11.0,19.9,11.0
+27,CartPole-v1 (HF),TrackB_Unfamiliar,noisy_row_u0_s1,Nemotron (neutral labels),2.8,3.0,0.0,11.0,16.9,11.0
+27,CartPole-v1 (HF),TrackB_Unfamiliar,noisy_row_u0_s1,Oracle,100.0,100.0,1.0,1.0,0.0,1.0
+28,CartPole-v1 (HF),TrackB_Unfamiliar,noisy_row_u0_s2,Random,10.67,10.668,0.17896103896103896,10.12,0.0,
+28,CartPole-v1 (HF),TrackB_Unfamiliar,noisy_row_u0_s2,Telemetry-Greedy,2.5,2.5,0.0021645021645021662,11.0,0.0,11.0
+28,CartPole-v1 (HF),TrackB_Unfamiliar,noisy_row_u0_s2,Decision-Tree (LOO),12.0,12.4,0.21645021645021645,11.0,0.0,11.0
+28,CartPole-v1 (HF),TrackB_Unfamiliar,noisy_row_u0_s2,"Nemotron (real, shuffled)",2.5,2.5,0.0021645021645021662,11.0,19.8,11.0
+28,CartPole-v1 (HF),TrackB_Unfamiliar,noisy_row_u0_s2,Nemotron (shuffled evidence),2.5,2.5,0.0021645021645021662,11.0,19.9,11.0
+28,CartPole-v1 (HF),TrackB_Unfamiliar,noisy_row_u0_s2,Nemotron (neutral labels),2.5,2.5,0.0021645021645021662,11.0,16.9,11.0
+28,CartPole-v1 (HF),TrackB_Unfamiliar,noisy_row_u0_s2,Oracle,49.0,48.6,1.0,1.0,0.0,1.0
+29,CartPole-v1 (HF),TrackB_Unfamiliar,noisy_row_u1_s0,Random,32.966,32.568,0.21039812646370026,10.1,0.0,
+29,CartPole-v1 (HF),TrackB_Unfamiliar,noisy_row_u1_s0,Telemetry-Greedy,13.6,14.6,0.0,11.0,0.0,11.0
+29,CartPole-v1 (HF),TrackB_Unfamiliar,noisy_row_u1_s0,Decision-Tree (LOO),26.3,26.1,0.13466042154566746,11.0,0.0,11.0
+29,CartPole-v1 (HF),TrackB_Unfamiliar,noisy_row_u1_s0,"Nemotron (real, shuffled)",14.7,15.3,0.008196721311475422,11.0,19.9,11.0
+29,CartPole-v1 (HF),TrackB_Unfamiliar,noisy_row_u1_s0,Nemotron (shuffled evidence),14.8,15.4,0.009367681498829047,11.0,20.0,11.0
+29,CartPole-v1 (HF),TrackB_Unfamiliar,noisy_row_u1_s0,Nemotron (neutral labels),14.8,15.4,0.009367681498829047,11.0,17.2,11.0
+29,CartPole-v1 (HF),TrackB_Unfamiliar,noisy_row_u1_s0,Oracle,100.0,100.0,1.0,1.0,0.0,1.0
