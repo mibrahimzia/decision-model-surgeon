@@ -6,7 +6,7 @@
 |---|---|
 | **Question** | Can a small "typed" decision model (it answers only from a fixed menu, no free text) choose which weights to edit to repair a failing neural network - better than random search, cheap heuristics, or a simple decision tree - without breaking what already works? |
 | **Short answer** | **Better than random, not better than a simple rule.** The decision model (Nemotron) beat random search and its shuffled-evidence control in paired runs on held-out 4-bit policy variants. It did **not** beat a plain decision tree or greedy baseline: in Test 1 the full-menu decision tree beat it on both held-out score (60.5 vs 55.5) and runs to 80% of oracle gain (5.70 vs 7.13); in Test 2 the same-pool tree was faster (4.76 vs 5.56 runs; scores 54.5 vs 54.8). Where the model looked strong earlier, the prompt supplied threshold rules and the model was following rules; a validation gate, not the model, prevented damage to healthy nets. |
-| **Main result** | Test 2, 34 held-out policy variants: [figure](figures/test2_results.png) and table below. |
+| **Main result** | Test 2, 34 held-out policy variants: [figure and table below](#test-2---main-result-34-new-held-out-variants). |
 | **Latest runs** | `notebooks/final.ipynb` - Test 1 (step14c, 30 variants) and Test 2 (34 new variants) |
 | **Raw data** | [data/](data/) - 18 CSVs, described in [data/README.md](data/README.md) |
 | **History notebook** | `notebooks/exploration.ipynb` - 49-cell lab notebook (Steps 7-14), kept as history and intentionally not cleaned |
@@ -89,19 +89,47 @@ These experiments motivated the newer tests but are not the current result. The 
 
 ## Figures - status and provenance
 
-All files in `figures/` are PNGs. The superseded early PTQ render `step11_b.png` was removed from the repository.
+All files in `figures/` are PNGs. The superseded early PTQ render `step11_b.png` was removed from the repository. The Test 2 main result is embedded above; the other eight figures are embedded below.
 
-| Figure | What it shows | Provenance / status |
-|---|---|---|
-| `figures/test2_results.png` | **Main result (Test 2, n=34):** mean held-out score and mean `RunsTo80`, 95% CI. Nemotron beats random but not the simple tree baseline. | Generated 24 Dec 2026 from `data/test2_results.csv` and `data/test2_cache_variants.csv`. |
-| `figures/step9_results.png` | Historical pre-gate MNIST Step 9 run (const4, random, rule, modelA, modelB, oracle; healthy controls; latency). | `exploration.ipynb` cell 15; higher-resolution loose copy; superseded by gated Step 10. |
-| `figures/step10_results.png` | MNIST gated Step 10 (old draft 3.1). | `exploration.ipynb` cell 17; matches `data/step10_run1.csv`. |
-| `figures/step_11_technically.png` | "Fix Quality" worst-class recall gain for synthetic 10-class nets (old draft 3.2). | Pixel-identical to `exploration.ipynb` cell 20 embedded output; rulebook prompt caveat above. |
-| `figures/step12b_ptq_results.png` | Post-quantization surgery: worst-class recall before/after for three modes (old draft 3.3). | Extracted from `exploration.ipynb` cell 24 embedded output; matches draft 3.3 numbers. |
-| `figures/step13a_ramp_synthetic_damage_added.png` | MountainCar-v0 real HF DQN ramp climb: 100% FP32 -> 0% with INT4 plus **synthetic damage we added ourselves** -> 0% after surgery. | Extracted from `exploration.ipynb` cell 26 (`step13_real_hf_ramp.png`). **The 0% collapse here comes from damage we injected, not a natural INT4 failure**; surgery did not recover it. Auxiliary probe, not the main result. |
-| `figures/step13c_ramp_natural_int4.png` | Same MountainCar ramp probe with natural INT4 (no synthetic damage): 100% -> 0% -> 0%; max ramp position 0.51 -> -0.455 -> -0.455. | Extracted from `exploration.ipynb` cell 32 (`step13c_natural_int4_recovery.png`). Auxiliary probe. Cell 31 records pure INT8 recovers 100% with no repair. |
-| `figures/search_trace_with_model.png` | Step 13 search race, two panels (MountainCar, CartPole): validation score vs test runs for random, proxy-ranked, Nemotron full menu and shortlist, oracle. | Pixel-identical to `exploration.ipynb` cell 37 embedded output; 10-test-run shortlist protocol, not the current Tests 1/2. |
-| `figures/search_trace_baselines.png` | Same search race without the two Nemotron lines. | Loose download copy of the Step 13 baseline panel. |
+**Test 2 - main result.** `figures/test2_results.png` is embedded [above](#test-2---main-result-34-new-held-out-variants): mean held-out score and mean `RunsTo80`, 95% CI. Nemotron beats random but not the simple tree baseline. Generated 24 Dec 2026 from `data/test2_results.csv` and `data/test2_cache_variants.csv`.
+
+### MNIST experiments
+
+**Step 9 - pre-gate MNIST run.** Historical pre-gate run (const4, random, rule, modelA, modelB, oracle; healthy controls; latency). From `exploration.ipynb` cell 15; higher-resolution loose copy; superseded by gated Step 10.
+
+![Step 9 pre-gate MNIST results](figures/step9_results.png)
+
+**Step 10 - gated MNIST.** MNIST gated Step 10 (old draft 3.1). From `exploration.ipynb` cell 17; matches `data/step10_run1.csv`.
+
+![Step 10 gated MNIST results](figures/step10_results.png)
+
+### Synthetic damage and post-quantization surgery
+
+**Step 11 - synthetic 10-class "Fix Quality".** Worst-class recall gain for synthetic 10-class nets (old draft 3.2). Pixel-identical to `exploration.ipynb` cell 20 embedded output; see the rulebook prompt caveat above.
+
+![Step 11 synthetic 10-class Fix Quality](figures/step_11_technically.png)
+
+**Step 12b - post-quantization surgery.** Worst-class recall before/after for three modes (old draft 3.3). Extracted from `exploration.ipynb` cell 24 embedded output; matches old draft 3.3 numbers (caveat: telemetry revealed the answer).
+
+![Post-quantization surgery results](figures/step12b_ptq_results.png)
+
+### Step 13 - real-policy ramp probes and search traces
+
+**Step 13a - synthetic damage added by us.** MountainCar-v0 real HF DQN ramp climb: 100% FP32 -> 0% with INT4 plus **synthetic damage we added ourselves** -> 0% after surgery. Extracted from `exploration.ipynb` cell 26 (`step13_real_hf_ramp.png`). **The 0% collapse here comes from damage we injected, not a natural INT4 failure**; surgery did not recover it. Auxiliary probe, not the main result.
+
+![Step 13a ramp climb with synthetic damage added by us](figures/step13a_ramp_synthetic_damage_added.png)
+
+**Step 13c - natural INT4 ramp probe.** Same MountainCar ramp probe with natural INT4 (no synthetic damage): 100% -> 0% -> 0%; max ramp position 0.51 -> -0.455 -> -0.455. Extracted from `exploration.ipynb` cell 32 (`step13c_natural_int4_recovery.png`). Auxiliary probe. Cell 31 records pure INT8 recovers 100% with no repair.
+
+![Step 13c natural INT4 ramp probe](figures/step13c_ramp_natural_int4.png)
+
+**Step 13 search race with model.** Two panels (MountainCar, CartPole): validation score vs test runs for random, proxy-ranked, Nemotron full menu and shortlist, oracle. Pixel-identical to `exploration.ipynb` cell 37 embedded output; 10-test-run shortlist protocol, not the current Tests 1/2.
+
+![Step 13 search race with model](figures/search_trace_with_model.png)
+
+**Step 13 search race baselines.** Same search race without the two Nemotron lines. Loose download copy of the Step 13 baseline panel.
+
+![Step 13 search race baselines](figures/search_trace_baselines.png)
 
 **Not in the repo:** the old draft's 3.4 held-out recovery-by-method chart and the latency-by-route (API vs self-hosted) chart. The raw 3.4 data never landed in the folder. The current main result is covered by `figures/test2_results.png`.
 
@@ -135,14 +163,3 @@ All files in `figures/` are PNGs. The superseded early PTQ render `step11_b.png`
 - Was a real Gemini-Dec2 run done anywhere? If not, should the relabelled CSV stay labelled as a relabel or be removed from `data/`?
 - Should `prompts.md` / `first_prompt.md` (in the original working folder, not copied here) be included as documentation of the rulebook prompts?
 
-## Changelog of this packaging pass (24 Dec 2026)
-
-- Renamed the repo folder to `decision-model-surgeon` and updated the README title to the agreed title.
-- Removed the 17 Dec 2026 report (`REPORT.md`, draft docx) and the proposal PDF from the repo; archived them outside the publishable folder. Current results are Tests 1 and 2.
-- Deleted the stale `step11_b_SUPERSEDED.png`; extracted/kept the matching 3.3 figure `step12b_ptq_results.png` and the auxiliary ramp probes.
-- Renamed `step13a_ramp_synthetic_damage.png` -> `step13a_ramp_synthetic_damage_added.png` and labelled it as damage we injected ourselves.
-- Added `figures/test2_results.png` (Test 2 main result) and embedded it above.
-- Moved figure documentation into this top-level README and removed `figures/README.md`.
-- Fixed the notebook cell-index note: the Gemini relabel is in `final.ipynb` cell 0, not cell 1.
-- Redacted a harmless key-format placeholder inside one `getpass` prompt in `exploration.ipynb`; re-ran the secret scan on the cleaned repo: no matches.
-- Added `.zenodo.json` with author ORCID `0009-0009-1445-0401` and the Apache-2.0 license; no Zenodo deposit or DOI has been created yet.

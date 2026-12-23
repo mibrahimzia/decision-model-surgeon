@@ -10,7 +10,7 @@ All CSVs here were produced by `notebooks/final.ipynb` (Tests 1 and 2) or `noteb
 | `step7_run1.csv` | 10 | Step 7 MNIST pilot (`kind, digit, before_*, naive_*, rule_*, model_*, model_unit, model_dir, model_mag, secs`). |
 | `step8_run1.csv` | 20 | Step 8 MNIST runs, constants vs rule vs model vs oracle, with chosen edit per digit (`model_unit/dir/mag`). |
 | `step9_run1.csv` | 15 | Step 9 MNIST runs (ungated): `const4`, `random`, `rule`, `modelA`, `modelB`, `oracle`; per-cell mean/worst and per-call latency/token fields (`A_*`, `B_*`). |
-| `step10_run1.csv` | 15 | Step 10 MNIST runs (gated): `const4(_gated)`, `modelA`, `hybA(_gated)`, `modelB`, `hybB(_gated)`, `oracle`; mean/worst + `*_accepted` counts. Backs the earlier gated MNIST result and `figures/step10_results.png`. |
+| `step10_run1.csv` | 15 | Step 10 MNIST runs (gated): `const4(_gated)`, `modelA`, `hybA(_gated)`, `modelB`, `hybB(_gated)`, `oracle`; mean/worst + `*_accepted` counts. Backs the earlier gated MNIST result (figure below). |
 | `step13_candidates_mc.csv` | 60 | Step 13 real-policy candidate menu for MountainCar (48 for CartPole in `_cp`): `site, op, mag, val, proxy_rank, agree_gain`. 12 sites x 4 ops x 3 mags would be 144; these are the reduced menus built in cell 37. |
 | `step13_candidates_cp.csv` | 48 | Same for CartPole-v1. |
 | `step14_results.csv` | 42 | Step 14 pilot: 6 variants (MountainCar/CartPole x TrackA_Quant + TrackB_Known_Bias/Scale) x 7 methods. |
@@ -18,7 +18,7 @@ All CSVs here were produced by `notebooks/final.ipynb` (Tests 1 and 2) or `noteb
 | `step14c_results_n30.csv` | 270 | Step 14c on 30 variants x 9 methods (10-step budget, `Hit80`). |
 | `step14c_gemini_dec2_n30.csv` | 270 | **Numerically identical** to `step14c_results_n30.csv` (max float difference 4e-16) except the three model arms are labelled `Gemini-Dec2 (...)` instead of `Nemotron (...)`. `final.ipynb` cell 0 explicitly rewrites `Nemotron` -> `Gemini-Dec2` in this file. Treat as the same run relabelled, not as independent Gemini evidence. |
 | `step14c_nemotron_n30.csv` | 270 | Step 14c rerun with Nemotron on the same 30 variants (the run that `final.ipynb` cell 0 prints and that differs from the file above; adds `Bad` = invalid picks, all 0). Backs the Test 1 table in the README. |
-| `test2_results.csv` | 238 | Test 2 "final exam": 34 new variants (MountainCar 12, CartPole 11, Acrobot 11; tracks `TrackA_Quant` 11, `T2_Output` 12, `T2_Hidden` 11) x 7 methods (`Random (full menu)`, `Random (same pool)`, `Greedy`, `Tree (same pool)`, `Tree (full menu)`, `Nemotron`, `Nemotron (shuffled evidence)`). Columns: `VarIdx, Env, Track, Fault, Gate, Method, ModelSecs, Bad, Val, Test, RecFrac, RunsTo80, Hit80`. Complete (all 34 variants). Backs the Test 2 table and `figures/test2_results.png`. |
+| `test2_results.csv` | 238 | Test 2 "final exam": 34 new variants (MountainCar 12, CartPole 11, Acrobot 11; tracks `TrackA_Quant` 11, `T2_Output` 12, `T2_Hidden` 11) x 7 methods (`Random (full menu)`, `Random (same pool)`, `Greedy`, `Tree (same pool)`, `Tree (full menu)`, `Nemotron`, `Nemotron (shuffled evidence)`). Columns: `VarIdx, Env, Track, Fault, Gate, Method, ModelSecs, Bad, Val, Test, RecFrac, RunsTo80, Hit80`. Complete (all 34 variants). Backs the Test 2 table and the figure below. |
 
 ### Columns common to the step14/test2 result tables
 
@@ -44,3 +44,14 @@ All CSVs here were produced by `notebooks/final.ipynb` (Tests 1 and 2) or `noteb
 Notes:
 - `test2_ckpt.pkl` was the resume checkpoint for Test 2. Its 238 records are identical to `test2_results.csv` (every column, zero difference), so it is not duplicated here.
 - A pickled array `ts` (`test_score` per candidate) and `vs` (`val_score`) is flattened above; `cands` tuples `(layer, unit, op, mag)` and `feats` dicts were merged per candidate.
+
+## Referenced figures
+
+**Step 10 - gated MNIST.**
+
+![Step 10 gated MNIST results](../figures/step10_results.png)
+
+**Test 2 - main result.**
+
+![Test 2 main results](../figures/test2_results.png)
+
